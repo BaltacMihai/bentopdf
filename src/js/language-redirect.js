@@ -33,6 +33,11 @@
   }
 
   function detect() {
+    // An explicitly configured non-English default is the primary language
+    // for first-time visitors, regardless of browser language.
+    if (fallback !== 'en' && languages.indexOf(fallback) !== -1) {
+      return fallback;
+    }
     var preferred = window.navigator.languages || [window.navigator.language];
     for (var i = 0; i < preferred.length; i++) {
       if (!preferred[i]) continue;

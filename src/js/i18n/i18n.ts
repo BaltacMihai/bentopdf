@@ -30,6 +30,7 @@ export const supportedLanguages = [
   'uk',
   'sk',
   'ca',
+  'ro',
   'fa',
 ] as const;
 export type SupportedLanguage = (typeof supportedLanguages)[number];
@@ -58,6 +59,7 @@ export const languageNames: Record<SupportedLanguage, string> = {
   uk: 'Українська',
   sk: 'Slovenčina',
   ca: 'Català',
+  ro: 'Română',
   fa: 'فارسی',
 };
 

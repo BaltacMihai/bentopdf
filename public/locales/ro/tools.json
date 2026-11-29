@@ -1,0 +1,1327 @@
+{
+  "categories": {
+    "favorites": "Favorite",
+    "popularTools": "Instrumente populare",
+    "editAnnotate": "Editare și adnotare",
+    "convertToPdf": "Convertire în PDF",
+    "convertFromPdf": "Convertire din PDF",
+    "organizeManage": "Organizare și gestionare",
+    "optimizeRepair": "Optimizare și reparare",
+    "securePdf": "Securizare PDF",
+    "input": "Intrare",
+    "output": "Ieșire"
+  },
+  "favorites": {
+    "add": "Adaugă la favorite",
+    "remove": "Elimină din favorite",
+    "hintLabel": "Sfat",
+    "hint": "Apasă lung pe un instrument pentru a-l adăuga la favorite.",
+    "hideHint": "Ascunde sfatul"
+  },
+  "convertToPdf": "Convertire în PDF",
+  "pdfMultiTool": {
+    "name": "Instrument multiplu PDF",
+    "subtitle": "Îmbină, împarte, organizează, șterge, rotește, adaugă pagini goale, extrage și duplică într-o interfață unificată."
+  },
+  "mergePdf": {
+    "name": "Îmbinare PDF",
+    "subtitle": "Combină mai multe PDF-uri într-un singur fișier. Păstrează marcajele.",
+    "retainPageLabels": "Păstrează etichetele originale ale paginilor din fiecare fișier",
+    "retainPageLabelsHint": "Dezactivat (implicit): PDF-ul îmbinat folosește numerotarea naturală 1–N. Activat: se păstrează etichetele originale ale paginilor din fiecare fișier (pot apărea etichete duplicate).",
+    "removeDuplicateFonts": "Elimină fonturile duplicate",
+    "alert": {
+      "thumbnailError": "Randarea miniaturilor paginilor a eșuat",
+      "noSelection": "Nu au fost selectate fișiere sau pagini pentru îmbinare.",
+      "mergeSuccess": "PDF-urile au fost îmbinate cu succes!",
+      "mergeFailed": "Îmbinarea PDF-urilor a eșuat.",
+      "mergeError": "Îmbinarea PDF-urilor a eșuat. Verifică dacă toate fișierele sunt valide și nu sunt protejate cu parolă.",
+      "workerError": "A apărut o eroare neașteptată în procesul de îmbinare.",
+      "loadError": "Încărcarea unuia sau mai multor fișiere PDF a eșuat"
+    },
+    "loader": {
+      "renderingPreviews": "Se randează previzualizările paginilor...",
+      "merging": "Se îmbină PDF-urile...",
+      "loadingDocuments": "Se încarcă documentele PDF..."
+    }
+  },
+  "splitPdf": {
+    "name": "Împărțire PDF",
+    "subtitle": "Extrage un interval de pagini într-un PDF nou."
+  },
+  "compressPdf": {
+    "name": "Comprimare PDF",
+    "subtitle": "Redu dimensiunea fișierului PDF."
+  },
+  "pdfEditor": {
+    "name": "Editor PDF",
+    "subtitle": "Adnotează, evidențiază, redactează, comentează, adaugă forme/imagini, caută și vizualizează PDF-uri."
+  },
+  "editPdfText": {
+    "name": "Editare text PDF",
+    "subtitle": "Apasă pe orice paragraf și editează-l direct, cu reflow în timp real, fonturi și stilizare.",
+    "saved": "PDF salvat cu succes! ({{size}} KB)",
+    "failedToLoad": "Încărcarea editorului de text PDF a eșuat.",
+    "loadingFonts": "Se încarcă fonturile...",
+    "fontsUnavailable": "Un font necesar pentru anumite caractere nu a putut fi descărcat. Verifică conexiunea și încearcă din nou, altfel acele caractere pot să nu apară corect în PDF-ul salvat.",
+    "howToUpload": "Încarcă PDF",
+    "howToClick": "Apasă pe un paragraf",
+    "howToRestyle": "Restilizează orice",
+    "relatedPdfEditor": "Adnotează și marchează PDF-uri",
+    "relatedSignPdf": "Desenează, scrie sau încarcă o semnătură",
+    "relatedWatermark": "Aplică text sau imagini",
+    "relatedStamps": "Plasează ștampile pe pagini",
+    "relatedCompress": "Redu dimensiunea fișierului",
+    "relatedOrganizeName": "Organizare PDF",
+    "relatedOrganize": "Reordonează și gestionează paginile",
+    "open": "Deschide",
+    "export": "Exportă",
+    "filterAll": "Toate",
+    "filterText": "Text",
+    "filterImages": "Imagini",
+    "filterShapes": "Forme",
+    "addText": "Adaugă text",
+    "langAuto": "Automat",
+    "change": "Schimbă",
+    "ignore": "Ignoră",
+    "next": "Următorul",
+    "replace": "Înlocuiește",
+    "replaceAll": "Înlocuiește tot",
+    "emptyState": "Deschide un PDF pentru a-i edita textul, imaginile și formele.",
+    "choosePdf": "Alege un PDF…",
+    "font": "Font",
+    "systemFonts": "Fonturi de sistem",
+    "color": "Culoare",
+    "alignment": "Aliniere",
+    "style": "Stil",
+    "lists": "Liste",
+    "outline": "Contur",
+    "spacing": "Spațiere",
+    "direction": "Direcție",
+    "dirAuto": "Automat",
+    "pathStroke": "Contur traseu",
+    "tipBackToUpload": "Înapoi la încărcare",
+    "tipOpenAnotherPdf": "Deschide alt PDF",
+    "tipExportS": "Exportă (⌘S)",
+    "tipUndoZ": "Anulează (⌘Z)",
+    "tipRedoZ": "Refă (⇧⌘Z)",
+    "tipFileDetails": "Detalii fișier",
+    "tipEditExistingContent": "Editează conținutul existent",
+    "tipWhatTheEditToolTouchesNarrowTheScopeOnBus": "Ce modifică instrumentul de editare. Restrânge domeniul pe paginile aglomerate.",
+    "tipClickThePageToAddATextBox": "Apasă pe pagină pentru a adăuga o casetă de text",
+    "tipSpellCheckLanguage": "Limba verificării ortografice",
+    "tipFindAndReplace": "Caută și înlocuiește",
+    "tipAddAnImage": "Adaugă o imagine",
+    "tipCopyThisPageSTextInReadingOrder": "Copiază textul acestei pagini în ordinea de citire",
+    "tipCheckTheSpellingOfThisPage": "Verifică ortografia acestei pagini",
+    "tipShowOrHideTheFormatPanel": "Afișează sau ascunde panoul de formatare",
+    "phReplaceWith": "Înlocuiește cu",
+    "tipAddToYourDictionary": "Adaugă în dicționarul tău",
+    "tipClose": "Închide",
+    "phFind": "Caută",
+    "tipPreviousMatch": "Rezultatul anterior",
+    "tipNextMatch": "Rezultatul următor",
+    "tipRotateLeft90": "Rotește la stânga cu 90°",
+    "tipRotateRight90": "Rotește la dreapta cu 90°",
+    "tipFlipHorizontal": "Răsucește orizontal",
+    "tipFlipVertical": "Răsucește vertical",
+    "tipReplaceThisImageKeepingItsPlacement": "Înlocuiește această imagine, păstrându-i poziția",
+    "tipAlternateTextForAccessibilityTaggedPdfs": "Text alternativ pentru accesibilitate (PDF-uri etichetate)",
+    "tipBringToFront": "Adu în față",
+    "tipSendToBack": "Trimite în spate",
+    "tipDuplicate": "Duplică",
+    "tipDelete": "Șterge",
+    "tipAlignLeftEdges": "Aliniază marginile din stânga",
+    "tipAlignHorizontalCenters": "Aliniază centrele orizontale",
+    "tipAlignRightEdges": "Aliniază marginile din dreapta",
+    "tipAlignTops": "Aliniază părțile de sus",
+    "tipAlignVerticalCenters": "Aliniază centrele verticale",
+    "tipAlignBottoms": "Aliniază părțile de jos",
+    "tipDistributeHorizontally": "Distribuie orizontal",
+    "tipDistributeVertically": "Distribuie vertical",
+    "tipFontSize": "Dimensiune font",
+    "tipListFontsInstalledOnThisDeviceChromium": "Listează fonturile instalate pe acest dispozitiv (Chromium)",
+    "tipCustomTextColor": "Culoare personalizată a textului",
+    "tipAlignLeft": "Aliniază la stânga",
+    "tipAlignCenter": "Aliniază la centru",
+    "tipAlignRight": "Aliniază la dreapta",
+    "tipJustify": "Aliniază stânga-dreapta",
+    "tipBold": "Aldin",
+    "tipItalic": "Cursiv",
+    "tipUnderline": "Subliniat",
+    "tipStrikethrough": "Tăiat",
+    "tipSuperscript": "Exponent",
+    "tipSubscript": "Indice",
+    "tipToggleBulletedItem": "Comută element cu marcator",
+    "tipToggleNumberedItem": "Comută element numerotat",
+    "tipNumberedListMarkerStyle": "Stilul marcatorului listei numerotate",
+    "tipDecreaseListIndentTab": "Redu indentarea listei (⇧Tab)",
+    "tipIncreaseListIndentTab": "Mărește indentarea listei (Tab)",
+    "tipTextOutlineColor": "Culoarea conturului textului",
+    "tipOutlineWidth0None": "Grosimea conturului (0 = fără)",
+    "tipFromContent": "Din conținut",
+    "tipLeftToRight": "De la stânga la dreapta",
+    "tipRightToLeft": "De la dreapta la stânga",
+    "tipStrokeColor": "Culoarea conturului",
+    "tipStrokeWidth": "Grosimea conturului",
+    "tipZoomPresets": "Niveluri de mărire presetate",
+    "tipZoomOut": "Micșorează",
+    "tipZoomIn": "Mărește",
+    "tipFitPage": "Potrivește la pagină",
+    "tipPreviousPage": "Pagina anterioară",
+    "tipTypeAPageNumberAndPressEnter": "Introdu un număr de pagină și apasă Enter",
+    "tipNextPage": "Pagina următoare",
+    "tipDocumentProperties": "Proprietăți document",
+    "tipHideBar": "Ascunde bara",
+    "tipShowBar": "Afișează bara"
+  },
+  "jpgToPdf": {
+    "name": "JPG în PDF",
+    "subtitle": "Creează un PDF din imagini JPG, JPEG și JPEG2000 (JP2/JPX)."
+  },
+  "signPdf": {
+    "name": "Semnare PDF",
+    "subtitle": "Desenează, scrie sau încarcă semnătura ta."
+  },
+  "cropPdf": {
+    "name": "Decupare PDF",
+    "subtitle": "Taie marginile fiecărei pagini din PDF."
+  },
+  "extractPages": {
+    "name": "Extragere pagini",
+    "subtitle": "Salvează o selecție de pagini ca fișiere noi."
+  },
+  "duplicateOrganize": {
+    "name": "Duplicare și organizare",
+    "subtitle": "Duplică, reordonează și șterge pagini.",
+    "saveChanges": "Salvează modificările"
+  },
+  "deletePages": {
+    "name": "Ștergere pagini",
+    "subtitle": "Elimină anumite pagini din document."
+  },
+  "editBookmarks": {
+    "name": "Editare marcaje",
+    "subtitle": "Adaugă, editează, importă, șterge și extrage marcaje PDF.",
+    "autoExtractExisting": "Extrage automat marcajele existente",
+    "importSectionTitle": "Sau importă marcaje",
+    "csvFormat": "Format CSV: titlu,pagină,nivel",
+    "jsonFormat": "Format JSON",
+    "uploadCsvAction": "Apasă pentru a încărca CSV",
+    "uploadJsonAction": "Apasă pentru a încărca JSON",
+    "orDragHere": "sau trage aici"
+  },
+  "tableOfContents": {
+    "name": "Cuprins",
+    "subtitle": "Generează o pagină de cuprins din marcajele PDF.",
+    "titleLabel": "Titlul cuprinsului",
+    "fontSize": "Dimensiune font",
+    "fontFamily": "Familie de fonturi",
+    "addBookmark": "Adaugă marcaj pentru pagina de cuprins",
+    "generateButton": "Generează cuprinsul",
+    "selectPdfFirst": "Te rugăm să selectezi mai întâi un fișier PDF.",
+    "statusReadingFileMainThread": "Se citește fișierul (fir principal)...",
+    "statusGenerating": "Se generează cuprinsul...",
+    "errorReadingFileWithMessage": "Eroare la citirea fișierului: {{message}}",
+    "successGeneratedDownloadStarted": "Cuprinsul a fost generat cu succes! Descărcarea a început.",
+    "workerErrorWithMessage": "Eroare: {{message}}",
+    "workerErrorOccurred": "A apărut o eroare în procesul de lucru. Verifică consola pentru detalii."
+  },
+  "pageNumbers": {
+    "name": "Numere de pagină",
+    "subtitle": "Inserează numere de pagină în document."
+  },
+  "addPageLabels": {
+    "name": "Adăugare etichete de pagină",
+    "subtitle": "Aplică etichete de pagină PDF cu cifre romane, prefixe și valori de start personalizate.",
+    "uploadHint": "Fișier PDF",
+    "howLabelsWorkTitle": "Cum funcționează etichetele",
+    "howLabelsWorkStep1": "Lasă intervalul de pagini gol pentru a eticheta toate paginile.",
+    "howLabelsWorkStep2": "Folosește stiluri precum cifrele romane pentru paginile introductive și numerotarea zecimală pentru corpul principal.",
+    "howLabelsWorkStep3": "Folosește un prefix cu valoarea de start 0 pentru a crea etichete precum A-0, A-1, A-2.",
+    "howLabelsWorkStep4": "Activează continuarea numerotării când o regulă folosește un interval discontinuu, precum 1-9,30-40 sau pare/impare.",
+    "labelRulesTitle": "Reguli de etichetare",
+    "addRule": "Adaugă regulă",
+    "removeExistingLabels": "Elimină etichetele de pagină existente înainte de a aplica aceste reguli",
+    "cpdfNote": "Acest instrument folosește CoherentPDF în browserul tău. Dacă CoherentPDF nu este configurat, ți se va cere să-l configurezi în Setări WASM.",
+    "processButton": "Adaugă etichete de pagină",
+    "howItWorksUploadTitle": "Încarcă fișierul",
+    "howItWorksUploadDescription": "Alege PDF-ul pe care vrei să-l reetichetezi.",
+    "howItWorksDefineTitle": "Definește regulile",
+    "howItWorksDefineDescription": "Setează una sau mai multe reguli de etichetare a paginilor, cu intervale de pagini, stiluri, prefixe și valori de start.",
+    "howItWorksDownloadTitle": "Descarcă",
+    "howItWorksDownloadDescription": "Salvează PDF-ul actualizat, cu noile etichete de pagină.",
+    "relatedToolsTitle": "Instrumente PDF similare",
+    "faqWhatIsQuestion": "Ce este o etichetă de pagină?",
+    "faqWhatIsAnswer": "O etichetă de pagină este numerotarea afișată de cititoarele PDF în miniaturi, în navigarea între pagini și în ferestrele de imprimare. Nu tipărește text nou pe pagina propriu-zisă.",
+    "faqMixQuestion": "Pot combina cifre romane și numere obișnuite?",
+    "faqMixAnswer": "Da. Adaugă mai multe reguli, de exemplu 1-4 cu LowercaseRoman și 5-20 cu DecimalArabic.",
+    "faqPrivacyQuestion": "Fișierele mele rămân private?",
+    "faqPrivacyAnswer": "Da. Procesarea are loc în browserul tău folosind CoherentPDF WASM. PDF-ul tău nu îți părăsește dispozitivul.",
+    "invalidFileTitle": "Fișier invalid",
+    "invalidFileMessage": "Te rugăm să încarci un fișier PDF valid.",
+    "loadingPdf": "Se încarcă PDF-ul...",
+    "protectedPdfTitle": "PDF protejat",
+    "protectedPdfMessage": "Acest PDF este protejat cu parolă. Te rugăm să folosești mai întâi instrumentul Decriptare sau Modificare permisiuni.",
+    "loadErrorMessage": "Încărcarea fișierului PDF a eșuat. Fișierul poate fi invalid, corupt sau protejat cu parolă.",
+    "fileMeta": "{{size}} • {{count}} pagini",
+    "ruleTitle": "Regula de etichetare {{number}}",
+    "pageRangeLabel": "Interval de pagini",
+    "pageRangePlaceholder": "Toate paginile sau, de ex., 1-4, 7, impare",
+    "labelStyleLabel": "Stil etichetă",
+    "labelPrefixLabel": "Prefix etichetă",
+    "labelPrefixPlaceholder": "Prefix opțional, de ex. A-",
+    "startValueLabel": "Valoare de start",
+    "continueNumbering": "Continuă numerotarea peste intervale discontinue",
+    "examplesNote": "Exemple: 1-4 pentru paginile introductive cu cifre romane, 15-20 cu prefixul A- și valoarea de start 0, sau impare cu continuarea numerotării activată.",
+    "uploadFirstMessage": "Te rugăm să încarci mai întâi un fișier PDF.",
+    "applyingLabels": "Se aplică etichetele de pagină...",
+    "invalidRangeMessage": "Regula {{number}} are un interval de pagini invalid: {{range}}",
+    "allPages": "toate paginile",
+    "emptyOutputMessage": "CoherentPDF a produs un fișier gol.",
+    "successMessage": "Etichetele de pagină au fost adăugate cu succes!",
+    "processErrorMessage": "Nu s-au putut adăuga etichetele de pagină.",
+    "styleOptions": {
+      "DecimalArabic": "Cifre arabe zecimale",
+      "LowercaseRoman": "Cifre romane mici",
+      "UppercaseRoman": "Cifre romane mari",
+      "LowercaseLetters": "Litere mici",
+      "UppercaseLetters": "Litere mari",
+      "NoLabelPrefixOnly": "Doar prefix, fără etichetă"
+    }
+  },
+  "batesNumbering": {
+    "name": "Numerotare Bates",
+    "subtitle": "Adaugă numere Bates secvențiale în unul sau mai multe fișiere PDF."
+  },
+  "addWatermark": {
+    "name": "Adăugare filigran",
+    "subtitle": "Aplică text sau o imagine peste paginile PDF-ului.",
+    "applyToAllPages": "Aplică pe toate paginile"
+  },
+  "headerFooter": {
+    "name": "Antet și subsol",
+    "subtitle": "Adaugă text în partea de sus și de jos a paginilor."
+  },
+  "invertColors": {
+    "name": "Inversare culori",
+    "subtitle": "Creează o versiune „mod întunecat” a PDF-ului."
+  },
+  "scannerEffect": {
+    "name": "Efect de scanare",
+    "subtitle": "Fă PDF-ul să arate ca un document scanat.",
+    "scanSettings": "Setări de scanare",
+    "colorspace": "Spațiu de culoare",
+    "gray": "Gri",
+    "border": "Bordură",
+    "rotate": "Rotire",
+    "rotateVariance": "Variație de rotire",
+    "brightness": "Luminozitate",
+    "contrast": "Contrast",
+    "blur": "Neclaritate",
+    "noise": "Zgomot",
+    "yellowish": "Tentă gălbuie",
+    "resolution": "Rezoluție",
+    "processButton": "Aplică efectul de scanare"
+  },
+  "adjustColors": {
+    "name": "Ajustare culori",
+    "subtitle": "Reglează fin luminozitatea, contrastul, saturația și altele în PDF.",
+    "colorSettings": "Setări de culoare",
+    "brightness": "Luminozitate",
+    "contrast": "Contrast",
+    "saturation": "Saturație",
+    "hueShift": "Deplasare nuanță",
+    "temperature": "Temperatură",
+    "tint": "Tentă",
+    "gamma": "Gamma",
+    "sepia": "Sepia",
+    "processButton": "Aplică ajustările de culoare"
+  },
+  "backgroundColor": {
+    "name": "Culoare de fundal",
+    "subtitle": "Schimbă culoarea de fundal a PDF-ului."
+  },
+  "changeTextColor": {
+    "name": "Schimbare culoare text",
+    "subtitle": "Schimbă culoarea textului din PDF."
+  },
+  "addStamps": {
+    "name": "Adăugare ștampile",
+    "subtitle": "Adaugă ștampile imagine în PDF folosind bara de instrumente pentru adnotări.",
+    "usernameLabel": "Nume utilizator pe ștampilă",
+    "usernamePlaceholder": "Introdu numele tău (pentru ștampile)",
+    "usernameHint": "Acest nume va apărea pe ștampilele create de tine.",
+    "saveButton": "Salvează PDF-ul ștampilat"
+  },
+  "removeAnnotations": {
+    "name": "Eliminare adnotări",
+    "subtitle": "Elimină comentariile, evidențierile și linkurile."
+  },
+  "pdfFormFiller": {
+    "name": "Completare formulare PDF",
+    "subtitle": "Completează formulare direct în browser. Acceptă și formulare XFA.",
+    "uploadHint": "Încarcă un PDF cu câmpuri de formular. Completează-le direct în vizualizatorul de mai jos, apoi apasă butonul pentru a salva și descărca formularul completat. Acceptă și formulare XFA.",
+    "xfaNoteTitle": "Notă despre formularele XFA:",
+    "xfaNoteDescription": "XFA (XML Forms Architecture) este un format vechi, acceptat doar de anumite vizualizatoare PDF precum BentoPDF și Firefox. Dacă deschizi un PDF XFA în alt program și vezi pagini goale sau niciun câmp de formular, înseamnă că acel vizualizator nu acceptă XFA. Pentru a vizualiza și completa corect formularele XFA, folosește Firefox sau Completarea formularelor din BentoPDF."
+  },
+  "createPdfForm": {
+    "name": "Creare formular PDF",
+    "subtitle": "Creează formulare PDF completabile cu câmpuri de text trase și plasate.",
+    "orSeparator": "SAU",
+    "createBlankPdf": "Creează PDF gol"
+  },
+  "removeBlankPages": {
+    "name": "Eliminare pagini goale",
+    "subtitle": "Detectează și șterge automat paginile goale.",
+    "sensitivityHint": "Mai mare = mai strict, doar pagini complet goale. Mai mic = permite pagini cu puțin conținut."
+  },
+  "imageToPdf": {
+    "name": "Imagini în PDF",
+    "subtitle": "Convertește JPG, PNG, BMP, GIF, TIFF, PNM, PGM, PBM, PPM, PAM, JXR, JPX, JP2, PSD, SVG, HEIC, WebP în PDF."
+  },
+  "pngToPdf": {
+    "name": "PNG în PDF",
+    "subtitle": "Creează un PDF dintr-una sau mai multe imagini PNG."
+  },
+  "webpToPdf": {
+    "name": "WebP în PDF",
+    "subtitle": "Creează un PDF dintr-una sau mai multe imagini WebP."
+  },
+  "svgToPdf": {
+    "name": "SVG în PDF",
+    "subtitle": "Creează un PDF dintr-una sau mai multe imagini SVG."
+  },
+  "bmpToPdf": {
+    "name": "BMP în PDF",
+    "subtitle": "Creează un PDF dintr-una sau mai multe imagini BMP."
+  },
+  "heicToPdf": {
+    "name": "HEIC în PDF",
+    "subtitle": "Creează un PDF dintr-una sau mai multe imagini HEIC."
+  },
+  "tiffToPdf": {
+    "name": "TIFF în PDF",
+    "subtitle": "Creează un PDF dintr-una sau mai multe imagini TIFF."
+  },
+  "textToPdf": {
+    "name": "Text în PDF",
+    "subtitle": "Convertește un fișier text simplu în PDF.",
+    "uploadFiles": "Încarcă fișiere",
+    "typeText": "Scrie text",
+    "acceptedFormats": "Fișiere text (.txt)",
+    "fontFamily": "Familie de fonturi",
+    "fontSize": "Dimensiune font",
+    "textColor": "Culoarea textului",
+    "pageSize": "Dimensiunea paginii",
+    "rtlAutoDetectNote": "Limbile scrise de la dreapta la stânga (arabă, urdu, persană etc.) sunt detectate automat, iar direcția textului este ajustată.",
+    "createButton": "Creează PDF"
+  },
+  "jsonToPdf": {
+    "name": "JSON în PDF",
+    "subtitle": "Convertește fișiere JSON în format PDF.",
+    "noteLabel": "Notă:",
+    "noteText": "Sunt acceptate doar fișierele JSON create de instrumentul de conversie PDF în JSON. Fișierele JSON standard de la alte instrumente nu vor funcționa.",
+    "acceptedFormats": "Mai multe fișiere JSON",
+    "status": {
+      "selectAtLeastOne": "Te rugăm să selectezi cel puțin 1 fișier JSON",
+      "selectedReady": "{{count}} fișier(e) selectat(e). Gata de conversie!",
+      "readingFiles": "Se citesc fișierele (fir principal)...",
+      "converting": "Se convertesc fișierele JSON în PDF-uri...",
+      "readError": "Eroare la citirea fișierelor: {{message}}",
+      "creatingZip": "Se creează fișierul ZIP...",
+      "success": "Fișierele JSON au fost convertite în PDF cu succes! Descărcarea ZIP a început.",
+      "zipError": "Eroare la crearea ZIP: {{message}}",
+      "workerError": "Eroare în procesul de lucru: {{message}}",
+      "getStarted": "Selectează fișiere JSON pentru a începe"
+    }
+  },
+  "pdfToJpg": {
+    "name": "PDF în JPG",
+    "subtitle": "Convertește fiecare pagină PDF într-o imagine JPG.",
+    "imageQuality": "Calitatea imaginii",
+    "imageQualityExplanation": "Calitate mai mare = dimensiune mai mare a fișierului",
+    "alert": {
+      "invalidFile": "Fișier invalid",
+      "invalidFileExplanation": "Te rugăm să încarci un fișier PDF.",
+      "noFile": "Niciun fișier",
+      "noFileExplanation": "Te rugăm să încarci mai întâi un fișier PDF.",
+      "conversionSuccess": "PDF-ul a fost convertit în JPG-uri cu succes!",
+      "conversionError": "Conversia PDF în JPG a eșuat. Fișierul ar putea fi corupt."
+    },
+    "loader": {
+      "converting": "Se convertește în JPG..."
+    }
+  },
+  "pdfToPng": {
+    "name": "PDF în PNG",
+    "subtitle": "Convertește fiecare pagină PDF într-o imagine PNG.",
+    "imageScale": "Scara imaginii",
+    "imageScaleExplanation": "Scară mai mare = calitate mai bună, dar dimensiune mai mare a fișierului",
+    "alert": {
+      "invalidFile": "Fișier invalid",
+      "invalidFileExplanation": "Te rugăm să încarci un fișier PDF.",
+      "noFile": "Niciun fișier",
+      "noFileExplanation": "Te rugăm să încarci mai întâi un fișier PDF.",
+      "conversionSuccess": "PDF-ul a fost convertit în PNG-uri cu succes!",
+      "conversionError": "Conversia PDF în PNG a eșuat. Fișierul ar putea fi corupt."
+    },
+    "loader": {
+      "converting": "Se convertește în PNG..."
+    }
+  },
+  "pdfToWebp": {
+    "name": "PDF în WebP",
+    "subtitle": "Convertește fiecare pagină PDF într-o imagine WebP.",
+    "imageQuality": "Calitatea imaginii",
+    "imageQualityExplanation": "Calitate mai mare = dimensiune mai mare a fișierului",
+    "alert": {
+      "invalidFile": "Fișier invalid",
+      "invalidFileExplanation": "Te rugăm să încarci un fișier PDF.",
+      "noFile": "Niciun fișier",
+      "noFileExplanation": "Te rugăm să încarci mai întâi un fișier PDF.",
+      "conversionSuccess": "PDF-ul a fost convertit în WebP-uri cu succes!",
+      "conversionError": "Conversia PDF în WebP a eșuat. Fișierul ar putea fi corupt."
+    },
+    "loader": {
+      "converting": "Se convertește în WebP..."
+    }
+  },
+  "pdfToBmp": {
+    "name": "PDF în BMP",
+    "subtitle": "Convertește fiecare pagină PDF într-o imagine BMP.",
+    "alert": {
+      "invalidFile": "Fișier invalid",
+      "invalidFileExplanation": "Te rugăm să încarci un fișier PDF.",
+      "noFile": "Niciun fișier",
+      "noFileExplanation": "Te rugăm să încarci mai întâi un fișier PDF.",
+      "conversionSuccess": "PDF-ul a fost convertit în BMP-uri cu succes!",
+      "conversionError": "Conversia PDF în BMP a eșuat. Fișierul ar putea fi corupt."
+    },
+    "loader": {
+      "converting": "Se convertește în BMP..."
+    }
+  },
+  "pdfToTiff": {
+    "name": "PDF în TIFF",
+    "subtitle": "Convertește fiecare pagină PDF într-o imagine TIFF.",
+    "dpi": "DPI (rezoluție)",
+    "dpiExplanation": "DPI mai mare = calitate mai bună pentru tipărire, dimensiune mai mare a fișierului",
+    "compression": "Comprimare",
+    "compressionExplanation": "LZW și Deflate sunt fără pierderi. CCITT Group 4 este cel mai potrivit pentru documente scanate alb-negru.",
+    "colorMode": "Mod de culoare",
+    "multiPage": "Salvează ca TIFF cu mai multe pagini (un singur fișier)",
+    "loadingVips": "Se încarcă procesorul de imagini...",
+    "converting": "Se convertește în TIFF...",
+    "alert": {
+      "invalidFile": "Fișier invalid",
+      "invalidFileExplanation": "Te rugăm să încarci un fișier PDF.",
+      "noFile": "Niciun fișier",
+      "noFileExplanation": "Te rugăm să încarci mai întâi un fișier PDF.",
+      "conversionSuccess": "PDF-ul a fost convertit în TIFF-uri cu succes!",
+      "conversionError": "Conversia PDF în TIFF a eșuat. Fișierul ar putea fi corupt.",
+      "conversionOutOfMemory": "Browserul a rămas fără memorie în timpul conversiei. Încearcă un DPI mai mic sau debifează opțiunea TIFF cu mai multe pagini pentru a converti paginile pe rând."
+    }
+  },
+  "pdfToCbz": {
+    "name": "PDF în CBZ",
+    "subtitle": "Convertește un PDF într-un fișier CBZ (arhivă Comic Book) pentru cititoare de benzi desenate.",
+    "imageFormat": "Format imagine",
+    "quality": "Calitatea imaginii",
+    "qualityExplanation": "Calitate mai mare = dimensiune mai mare a fișierului",
+    "scale": "Scară",
+    "scaleExplanation": "Scară mai mare = calitate mai bună pentru ecrane de înaltă rezoluție",
+    "grayscale": "Convertește în tonuri de gri",
+    "manga": "Mod manga (de la dreapta la stânga)",
+    "includeMetadata": "Include metadate ComicInfo.xml",
+    "titleLabel": "Titlu",
+    "seriesLabel": "Serie",
+    "authorLabel": "Autor(i)",
+    "numberLabel": "Nr.",
+    "volumeLabel": "Vol.",
+    "publisherLabel": "Editură",
+    "tagsLabel": "Etichete / Gen",
+    "yearLabel": "Anul publicării",
+    "ratingLabel": "Evaluare (0-5)",
+    "converting": "Se convertește în CBZ...",
+    "alert": {
+      "invalidFile": "Fișier invalid",
+      "invalidFileExplanation": "Te rugăm să încarci un fișier PDF.",
+      "noFile": "Niciun fișier",
+      "noFileExplanation": "Te rugăm să încarci mai întâi un fișier PDF.",
+      "conversionSuccess": "PDF-ul a fost convertit în CBZ cu succes!",
+      "conversionError": "Conversia PDF în CBZ a eșuat. Fișierul ar putea fi corupt."
+    }
+  },
+  "pdfToGreyscale": {
+    "name": "PDF în tonuri de gri",
+    "subtitle": "Convertește toate culorile în alb-negru."
+  },
+  "pdfToJson": {
+    "name": "PDF în JSON",
+    "subtitle": "Convertește fișiere PDF în format JSON.",
+    "convertButton": "Convertește în JSON",
+    "status": {
+      "selectAtLeastOne": "Te rugăm să selectezi cel puțin 1 fișier PDF",
+      "selectedReady": "{{count}} fișier(e) selectat(e). Gata de conversie!",
+      "checkingEncrypted": "Se verifică dacă există PDF-uri criptate...",
+      "readingFiles": "Se citesc fișierele (fir principal)...",
+      "converting": "Se convertesc PDF-urile în JSON...",
+      "readError": "Eroare la citirea fișierelor: {{message}}",
+      "creatingZip": "Se creează fișierul ZIP...",
+      "success": "PDF-urile au fost convertite în JSON cu succes! Descărcarea ZIP a început.",
+      "zipError": "Eroare la crearea ZIP: {{message}}",
+      "workerError": "Eroare în procesul de lucru: {{message}}",
+      "getStarted": "Selectează fișiere PDF pentru a începe"
+    }
+  },
+  "ocrPdf": {
+    "name": "OCR PDF",
+    "subtitle": "Face un PDF căutabil și copiabil.",
+    "languagesInDocument": "Limbile din document",
+    "searchLanguagesPlaceholder": "Caută limbi...",
+    "selectedLabel": "Selectate:",
+    "none": "Niciuna",
+    "advancedSettingsSummary": "Setări avansate (recomandate pentru a îmbunătăți acuratețea)",
+    "resolutionLabel": "Rezoluție",
+    "resolutionStandard": "Standard (192 DPI)",
+    "resolutionHigh": "Înaltă (288 DPI)",
+    "resolutionUltra": "Ultra (384 DPI)",
+    "binarizeLabel": "Binarizează imaginea (îmbunătățește contrastul pentru scanări curate)",
+    "embedFullFontsLabel": "Încorporează fonturile complete (fișier mai mare, compatibilitate mai bună)",
+    "whitelistPresetLabel": "Presetare listă de caractere permise",
+    "whitelistNone": "Fără (toate caracterele)",
+    "whitelistAlphanumeric": "Alfanumeric + punctuație de bază",
+    "whitelistNumbersCurrency": "Numere + simboluri valutare",
+    "whitelistLettersOnly": "Doar litere (A-Z, a-z)",
+    "whitelistNumbersOnly": "Doar numere (0-9)",
+    "whitelistInvoice": "Factură/Chitanță (numere, $, ., -, /)",
+    "whitelistForms": "Formulare (alfanumeric + simboluri uzuale)",
+    "whitelistCustom": "Personalizat...",
+    "whitelistHelp": "Doar aceste caractere vor fi recunoscute. Lasă gol pentru toate caracterele.",
+    "whitelistInputLabel": "Listă de caractere permise (opțional)",
+    "whitelistInputPlaceholder": "ex.: abcdefghijklmnopqrstuvwxyz0123456789$.,",
+    "startButton": "Pornește OCR",
+    "progressInitializing": "Se inițializează...",
+    "resultsTitle": "OCR finalizat",
+    "resultsDescription": "PDF-ul tău căutabil este gata. Poți de asemenea să copiezi sau să descarci textul extras de mai jos.",
+    "copyToClipboard": "Copiază în clipboard",
+    "downloadTxt": "Descarcă ca .txt",
+    "downloadSearchablePdf": "Descarcă PDF-ul căutabil",
+    "statusPrefix": "Stare: {{status}}",
+    "availabilityInvalidConfig": "Această instalare nu expune nicio limbă OCR validă. Reconstruiește-o cu VITE_TESSERACT_AVAILABLE_LANGUAGES setat la coduri Tesseract valide.",
+    "availabilityBundles": "Această instalare include OCR pentru: {{languages}}.",
+    "noLanguagesAvailable": "Nu există limbi OCR disponibile în această instalare.",
+    "noLanguagesTitle": "Nicio limbă selectată",
+    "noLanguagesMessage": "Te rugăm să selectezi cel puțin o limbă pentru OCR.",
+    "noFileTitle": "Niciun fișier",
+    "noFileMessage": "Te rugăm să încarci mai întâi un fișier PDF.",
+    "languageUnavailableTitle": "Limba OCR nu este disponibilă",
+    "ocrErrorTitle": "Eroare OCR",
+    "ocrErrorMessage": "A apărut o eroare în timpul procesului OCR. Este posibil ca procesul de lucru să nu se fi încărcat. Te rugăm să încerci din nou.",
+    "howItWorksTitle": "Cum funcționează:",
+    "extractTextLabel": "Extragere text:",
+    "extractTextDescription": "Folosește Tesseract OCR pentru a recunoaște textul din imagini scanate sau PDF-uri.",
+    "searchableOutputLabel": "Rezultat căutabil:",
+    "searchableOutputDescription": "Creează un PDF nou cu un strat de text invizibil, care face documentul complet căutabil, păstrând aspectul original.",
+    "characterFilteringLabel": "Filtrarea caracterelor:",
+    "characterFilteringDescription": "Folosește liste de caractere permise pentru a elimina caracterele nedorite și a îmbunătăți acuratețea pentru anumite tipuri de documente (facturi, formulare etc.).",
+    "multiLanguageSupportLabel": "Suport multilingv:",
+    "multiLanguageSupportDescription": "Selectează mai multe limbi pentru documente cu conținut în limbi mixte."
+  },
+  "alternateMerge": {
+    "name": "Alternare și amestecare pagini",
+    "subtitle": "Îmbină PDF-uri alternând paginile din fiecare PDF. Păstrează marcajele.",
+    "retainPageLabels": "Păstrează etichetele originale ale paginilor din fiecare fișier",
+    "retainPageLabelsHint": "Dezactivat (implicit): PDF-ul îmbinat folosește numerotarea naturală 1–N. Activat: se păstrează etichetele originale ale paginilor din fiecare fișier (pot apărea etichete duplicate)."
+  },
+  "duplexCollate": {
+    "name": "Colaționare duplex",
+    "subtitle": "Reordonează un PDF scanat ca două blocuri (toate fețele, apoi toate versourile) în ordinea corectă față/verso.",
+    "totalPagesLabel": "Total pagini:",
+    "splitAfterPageLabel": "Împarte după pagina",
+    "splitAfterPagePlaceholder": "ex. 50",
+    "backBlockOrderLabel": "Ordinea blocului verso",
+    "backBlockReverseOption": "Inversează blocul verso (frecvent pentru stive răsturnate)",
+    "backBlockKeepOption": "Păstrează blocul verso așa cum este",
+    "autoSplitButton": "Detectare automată a împărțirii (la jumătate)",
+    "exportGroupedLabel": "Exportă fișiere grupate în funcție de lungimea documentului original",
+    "pagesPerDocumentLabel": "Pagini per document original",
+    "groupedHelp": "Dacă este activat, rezultatul este un ZIP care conține câte un PDF pentru fiecare document grupat.",
+    "collateButton": "Colaționează PDF",
+    "invalidFileTitle": "Fișier invalid",
+    "invalidFileMessage": "Te rugăm să selectezi un fișier PDF.",
+    "loadingPdf": "Se încarcă PDF-ul...",
+    "loadErrorMessage": "Încărcarea fișierului PDF a eșuat.",
+    "fileMeta": "{{size}} - {{count}} pagini",
+    "oddPageWarning": "Număr impar de pagini ({{count}}). O scanare duplex ar trebui să aibă un număr par de pagini; este posibil să lipsească sau să fie în plus o pagină.",
+    "previewSummary": "Bloc față: {{frontCount}} pagină/pagini, bloc verso: {{backCount}} pagină/pagini. Rezultat: {{outputCount}} pagină/pagini, în secvența față/verso.",
+    "previewMismatchWarning": "Lungimile blocurilor față și verso diferă ({{frontCount}} față față de {{backCount}} verso). Cele {{extraCount}} pagină/pagini în plus de pe partea mai lungă vor fi adăugate nepereche la final.",
+    "missingFileTitle": "Fișier lipsă",
+    "missingFileMessage": "Te rugăm să încarci un PDF cu cel puțin 2 pagini înainte de procesare.",
+    "invalidSplitTitle": "Punct de împărțire invalid",
+    "invalidSplitMessage": "Punctul de împărțire trebuie să fie între pagina 1 și pagina {{maxSplit}}.",
+    "unevenConfirmTitle": "Blocuri inegale",
+    "unevenConfirmMessage": "Blocul față are {{frontCount}} pagină/pagini, iar blocul verso are {{backCount}} pagină/pagini.\nDe obicei, aceasta înseamnă că o pagină a fost scanată de două ori sau lipsește.\n\nCele {{extraCount}} pagină/pagini fără pereche vor fi adăugate la final.\n\nContinui oricum?",
+    "invalidGroupTitle": "Dimensiune de grup invalidă",
+    "invalidGroupMessage": "Te rugăm să introduci un număr valid de pagini per document original.",
+    "collatingLoader": "Se colaționează scanarea duplex...",
+    "successMessage": "PDF-ul colaționat a fost generat cu succes.",
+    "successGroupedMessage": "Colaționare finalizată. S-au generat {{fileCount}} fișier(e) grupat(e).",
+    "processErrorMessage": "Colaționarea PDF-ului a eșuat.",
+    "howItWorksStep1Title": "Încarcă scanarea",
+    "howItWorksStep1": "Plasează PDF-ul unic care conține toate fețele, urmate de toate versourile.",
+    "howItWorksStep2Title": "Stabilește punctul de împărțire",
+    "howItWorksStep2": "Marchează unde se termină blocul față, apoi alege dacă blocul verso trebuie inversat.",
+    "howItWorksStep3Title": "Colaționează și descarcă",
+    "howItWorksStep3": "Obține un singur PDF intercalat sau un ZIP cu câte un fișier separat pentru fiecare document original.",
+    "faqOddPagesQuestion": "Ce se întâmplă dacă scanarea mea are un număr impar de pagini?",
+    "faqOddPagesAnswer": "O scanare duplex ar trebui să aibă un număr par de pagini. Dacă nu are, probabil că o pagină a fost scanată de două ori sau a fost omisă. Instrumentul te avertizează înainte de procesare, iar paginile fără pereche sunt adăugate la final, astfel încât nimic să nu se piardă.",
+    "faqBackOrderQuestion": "De ce aș păstra blocul verso așa cum este?",
+    "faqBackOrderAnswer": "Depinde de modul în care a fost introdusă stiva pentru a doua trecere. Întoarcerea întregii stive produce versourile în ordine inversă, ceea ce este setarea implicită. Dacă scanerul ți le-a returnat în aceeași ordine cu fețele, alege să păstrezi blocul așa cum este."
+  },
+  "addAttachments": {
+    "name": "Adăugare atașamente",
+    "subtitle": "Încorporează unul sau mai multe fișiere în PDF."
+  },
+  "extractAttachments": {
+    "name": "Extragere atașamente",
+    "subtitle": "Extrage toate fișierele încorporate din PDF-uri sub formă de ZIP."
+  },
+  "editAttachments": {
+    "name": "Editare atașamente",
+    "subtitle": "Vizualizează sau elimină atașamentele din PDF."
+  },
+  "dividePages": {
+    "name": "Divizare pagini",
+    "subtitle": "Împarte paginile pe orizontală sau pe verticală."
+  },
+  "addBlankPage": {
+    "name": "Adăugare pagină goală",
+    "subtitle": "Inserează o pagină goală oriunde în PDF."
+  },
+  "reversePages": {
+    "name": "Inversare pagini",
+    "subtitle": "Inversează ordinea tuturor paginilor din document."
+  },
+  "rotatePdf": {
+    "name": "Rotire PDF",
+    "subtitle": "Rotește paginile în trepte de 90 de grade."
+  },
+  "rotateCustom": {
+    "name": "Rotire cu grade personalizate",
+    "subtitle": "Rotește paginile cu orice unghi personalizat."
+  },
+  "nUpPdf": {
+    "name": "PDF N-Up",
+    "subtitle": "Aranjează mai multe pagini pe o singură foaie."
+  },
+  "combineToSinglePage": {
+    "name": "Combinare într-o singură pagină",
+    "subtitle": "Îmbină toate paginile într-o singură pagină continuă."
+  },
+  "viewMetadata": {
+    "name": "Vizualizare metadate",
+    "subtitle": "Inspectează proprietățile ascunse ale PDF-ului."
+  },
+  "editMetadata": {
+    "name": "Editare metadate",
+    "subtitle": "Schimbă autorul, titlul și alte proprietăți."
+  },
+  "pdfsToZip": {
+    "name": "PDF-uri în ZIP",
+    "subtitle": "Împachetează mai multe fișiere PDF într-o arhivă ZIP."
+  },
+  "comparePdfs": {
+    "name": "Comparare PDF-uri",
+    "subtitle": "Compară două PDF-uri unul lângă altul.",
+    "firstPdf": "Primul PDF",
+    "secondPdf": "Al doilea PDF",
+    "clickOrDrop": "Apasă sau plasează",
+    "page": "Pagină",
+    "overlay": "Suprapunere",
+    "sideBySide": "Unul lângă altul",
+    "flicker": "Alternare rapidă",
+    "syncScroll": "Derulare sincronizată",
+    "export": "Exportă",
+    "exportAsPdf": "Exportă ca PDF",
+    "splitView": "Vizualizare împărțită",
+    "alternating": "Alternativ",
+    "leftDocument": "Document stânga",
+    "rightDocument": "Document dreapta",
+    "original": "Original",
+    "modified": "Modificat",
+    "searchChanges": "Caută modificări...",
+    "deleted": "Șters",
+    "added": "Adăugat",
+    "prevPage": "Pagina anterioară",
+    "nextPage": "Pagina următoare",
+    "prevChange": "Modificarea anterioară",
+    "nextChange": "Modificarea următoare",
+    "uploadTwoPdfs": "Încarcă două PDF-uri pentru a vedea diferențele.",
+    "noDifferences": "Nu au fost detectate diferențe pe această pagină.",
+    "noMatchingChanges": "Nicio modificare nu corespunde filtrului curent.",
+    "pageNotExist": "Pagina {{page}} nu există în acest PDF.",
+    "noPairedPage": "Nu există pagină pereche pentru această parte.",
+    "buildingModel": "Se construiește modelul de asociere a paginilor...",
+    "indexingPdf": "Se indexează PDF-ul {{num}}, pagina {{page}} din {{total}}...",
+    "loadingComparison": "Se încarcă comparația {{current}} din {{total}}...",
+    "runningOcr": "Se rulează OCR pe pagina {{page}}...",
+    "preparingExport": "Se pregătește exportul PDF...",
+    "renderingPage": "Se randează pagina {{current}} din {{total}}...",
+    "exportError": "Eroare la export",
+    "exportFailed": "Nu s-a putut exporta PDF-ul de comparație.",
+    "loadingFile": "Se încarcă {{name}}...",
+    "invalidFile": "Fișier invalid",
+    "invalidFileMsg": "Te rugăm să selectezi un fișier PDF valid.",
+    "loadError": "Nu s-a putut încărca PDF-ul. Poate fi corupt sau protejat cu parolă."
+  },
+  "posterizePdf": {
+    "name": "Posterizare PDF",
+    "subtitle": "Împarte o pagină mare în mai multe pagini mai mici."
+  },
+  "fixPageSize": {
+    "name": "Corectare dimensiune pagină",
+    "subtitle": "Standardizează toate paginile la o dimensiune uniformă."
+  },
+  "linearizePdf": {
+    "name": "Liniarizare PDF",
+    "subtitle": "Optimizează PDF-ul pentru vizualizare rapidă pe web."
+  },
+  "pageDimensions": {
+    "name": "Dimensiuni pagină",
+    "subtitle": "Analizează dimensiunea, orientarea și unitățile paginilor."
+  },
+  "removeRestrictions": {
+    "name": "Eliminare restricții",
+    "subtitle": "Elimină protecția cu parolă și restricțiile de securitate asociate fișierelor PDF semnate digital."
+  },
+  "repairPdf": {
+    "name": "Reparare PDF",
+    "subtitle": "Recuperează date din fișiere PDF corupte sau deteriorate."
+  },
+  "encryptPdf": {
+    "name": "Criptare PDF",
+    "subtitle": "Blochează PDF-ul adăugând o parolă."
+  },
+  "sanitizePdf": {
+    "name": "Igienizare PDF",
+    "subtitle": "Elimină metadatele, adnotările, scripturile și altele."
+  },
+  "decryptPdf": {
+    "name": "Decriptare PDF",
+    "subtitle": "Deblochează PDF-ul eliminând protecția cu parolă."
+  },
+  "flattenPdf": {
+    "name": "Aplatizare PDF",
+    "subtitle": "Face câmpurile de formular și adnotările needitabile."
+  },
+  "removeMetadata": {
+    "name": "Eliminare metadate",
+    "subtitle": "Elimină datele ascunse din PDF."
+  },
+  "changePermissions": {
+    "name": "Modificare permisiuni",
+    "subtitle": "Setează sau modifică permisiunile utilizatorilor pentru un PDF."
+  },
+  "odtToPdf": {
+    "name": "ODT în PDF",
+    "subtitle": "Convertește fișiere OpenDocument Text în format PDF. Acceptă mai multe fișiere.",
+    "acceptedFormats": "Fișiere ODT",
+    "convertButton": "Convertește în PDF"
+  },
+  "csvToPdf": {
+    "name": "CSV în PDF",
+    "subtitle": "Convertește fișiere de tip foaie de calcul CSV în format PDF. Acceptă mai multe fișiere.",
+    "acceptedFormats": "Fișiere CSV",
+    "convertButton": "Convertește în PDF"
+  },
+  "rtfToPdf": {
+    "name": "RTF în PDF",
+    "subtitle": "Convertește documente Rich Text Format în PDF. Acceptă mai multe fișiere.",
+    "acceptedFormats": "Fișiere RTF",
+    "convertButton": "Convertește în PDF"
+  },
+  "wordToPdf": {
+    "name": "Word în PDF",
+    "subtitle": "Convertește documente Word (DOCX, DOC, ODT, RTF) în format PDF. Acceptă mai multe fișiere.",
+    "acceptedFormats": "Fișiere DOCX, DOC, ODT, RTF",
+    "convertButton": "Convertește în PDF"
+  },
+  "excelToPdf": {
+    "name": "Excel în PDF",
+    "subtitle": "Convertește foi de calcul Excel (XLSX, XLS, ODS, CSV) în format PDF. Acceptă mai multe fișiere.",
+    "acceptedFormats": "Fișiere XLSX, XLS, ODS, CSV",
+    "convertButton": "Convertește în PDF"
+  },
+  "powerpointToPdf": {
+    "name": "PowerPoint în PDF",
+    "subtitle": "Convertește prezentări PowerPoint (PPTX, PPT, ODP) în format PDF. Acceptă mai multe fișiere.",
+    "acceptedFormats": "Fișiere PPTX, PPT, ODP",
+    "convertButton": "Convertește în PDF"
+  },
+  "markdownToPdf": {
+    "name": "Markdown în PDF",
+    "subtitle": "Scrie sau lipește Markdown și exportă-l ca PDF frumos formatat.",
+    "paneMarkdown": "Markdown",
+    "panePreview": "Previzualizare",
+    "btnUpload": "Selectează",
+    "btnSyncScroll": "Derulare sincronizată",
+    "btnSettings": "Setări",
+    "btnExportPdf": "Exportă PDF",
+    "settingsTitle": "Setări Markdown",
+    "settingsPreset": "Presetare",
+    "presetDefault": "Implicit (similar GFM)",
+    "presetCommonmark": "CommonMark (strict)",
+    "presetZero": "Minimal (fără funcții)",
+    "settingsOptions": "Opțiuni Markdown",
+    "optAllowHtml": "Permite etichete HTML",
+    "optBreaks": "Convertește liniile noi în <br>",
+    "optLinkify": "Convertește automat URL-urile în linkuri",
+    "optTypographer": "Tipografic (ghilimele inteligente etc.)"
+  },
+  "pdfBooklet": {
+    "name": "Broșură PDF",
+    "subtitle": "Rearanjează paginile pentru tipărirea broșurilor față-verso. Împătură și capsează pentru a crea o broșură.",
+    "howItWorks": "Cum funcționează:",
+    "step1": "Încarcă un fișier PDF.",
+    "step2": "Paginile vor fi rearanjate în ordinea broșurii.",
+    "step3": "Tipărește față-verso, întoarce pe marginea scurtă, împătură și capsează.",
+    "paperSize": "Dimensiunea hârtiei",
+    "orientation": "Orientare",
+    "portrait": "Portret",
+    "landscape": "Peisaj",
+    "pagesPerSheet": "Pagini pe foaie",
+    "createBooklet": "Creează broșura",
+    "processing": "Se procesează...",
+    "pageCount": "Numărul de pagini va fi completat până la un multiplu de 4, dacă este necesar."
+  },
+  "xpsToPdf": {
+    "name": "XPS în PDF",
+    "subtitle": "Convertește documente XPS/OXPS în format PDF. Acceptă mai multe fișiere.",
+    "acceptedFormats": "Fișiere XPS, OXPS",
+    "convertButton": "Convertește în PDF"
+  },
+  "mobiToPdf": {
+    "name": "MOBI în PDF",
+    "subtitle": "Convertește cărți electronice MOBI în format PDF. Acceptă mai multe fișiere.",
+    "acceptedFormats": "Fișiere MOBI",
+    "convertButton": "Convertește în PDF"
+  },
+  "epubToPdf": {
+    "name": "EPUB în PDF",
+    "subtitle": "Convertește cărți electronice EPUB în format PDF. Acceptă mai multe fișiere.",
+    "acceptedFormats": "Fișiere EPUB",
+    "convertButton": "Convertește în PDF"
+  },
+  "fb2ToPdf": {
+    "name": "FB2 în PDF",
+    "subtitle": "Convertește cărți electronice FictionBook (FB2) în format PDF. Acceptă mai multe fișiere.",
+    "acceptedFormats": "Fișiere FB2",
+    "convertButton": "Convertește în PDF"
+  },
+  "cbzToPdf": {
+    "name": "CBZ în PDF",
+    "subtitle": "Convertește arhive de benzi desenate (CBZ/CBR) în format PDF. Acceptă mai multe fișiere.",
+    "acceptedFormats": "Fișiere CBZ, CBR",
+    "convertButton": "Convertește în PDF"
+  },
+  "wpdToPdf": {
+    "name": "WPD în PDF",
+    "subtitle": "Convertește documente WordPerfect (WPD) în format PDF. Acceptă mai multe fișiere.",
+    "acceptedFormats": "Fișiere WPD",
+    "convertButton": "Convertește în PDF"
+  },
+  "wpsToPdf": {
+    "name": "WPS în PDF",
+    "subtitle": "Convertește documente WPS Office în format PDF. Acceptă mai multe fișiere.",
+    "acceptedFormats": "Fișiere WPS",
+    "convertButton": "Convertește în PDF"
+  },
+  "xmlToPdf": {
+    "name": "XML în PDF",
+    "subtitle": "Convertește documente XML în format PDF. Acceptă mai multe fișiere.",
+    "acceptedFormats": "Fișiere XML",
+    "convertButton": "Convertește în PDF"
+  },
+  "pagesToPdf": {
+    "name": "Pages în PDF",
+    "subtitle": "Convertește documente Apple Pages în format PDF. Acceptă mai multe fișiere.",
+    "acceptedFormats": "Fișiere Pages",
+    "convertButton": "Convertește în PDF"
+  },
+  "odgToPdf": {
+    "name": "ODG în PDF",
+    "subtitle": "Convertește fișiere OpenDocument Graphics (ODG) în format PDF. Acceptă mai multe fișiere.",
+    "acceptedFormats": "Fișiere ODG",
+    "convertButton": "Convertește în PDF"
+  },
+  "odsToPdf": {
+    "name": "ODS în PDF",
+    "subtitle": "Convertește fișiere OpenDocument Spreadsheet (ODS) în format PDF. Acceptă mai multe fișiere.",
+    "acceptedFormats": "Fișiere ODS",
+    "convertButton": "Convertește în PDF"
+  },
+  "odpToPdf": {
+    "name": "ODP în PDF",
+    "subtitle": "Convertește fișiere OpenDocument Presentation (ODP) în format PDF. Acceptă mai multe fișiere.",
+    "acceptedFormats": "Fișiere ODP",
+    "convertButton": "Convertește în PDF"
+  },
+  "pubToPdf": {
+    "name": "PUB în PDF",
+    "subtitle": "Convertește fișiere Microsoft Publisher (PUB) în format PDF. Acceptă mai multe fișiere.",
+    "acceptedFormats": "Fișiere PUB",
+    "convertButton": "Convertește în PDF"
+  },
+  "vsdToPdf": {
+    "name": "VSD în PDF",
+    "subtitle": "Convertește fișiere Microsoft Visio (VSD, VSDX) în format PDF. Acceptă mai multe fișiere.",
+    "acceptedFormats": "Fișiere VSD, VSDX",
+    "convertButton": "Convertește în PDF"
+  },
+  "psdToPdf": {
+    "name": "PSD în PDF",
+    "subtitle": "Convertește fișiere Adobe Photoshop (PSD) în format PDF. Acceptă mai multe fișiere.",
+    "acceptedFormats": "Fișiere PSD",
+    "convertButton": "Convertește în PDF"
+  },
+  "pdfToSvg": {
+    "name": "PDF în SVG",
+    "subtitle": "Convertește fiecare pagină a unui fișier PDF într-un grafic vectorial scalabil (SVG), pentru calitate perfectă la orice dimensiune."
+  },
+  "extractTables": {
+    "name": "Extragere tabele PDF",
+    "subtitle": "Extrage tabele din fișiere PDF și exportă-le ca CSV, JSON sau Markdown."
+  },
+  "pdfToCsv": {
+    "name": "PDF în CSV",
+    "subtitle": "Extrage tabele din PDF și convertește-le în format CSV."
+  },
+  "pdfToExcel": {
+    "name": "PDF în Excel",
+    "subtitle": "Extrage tabele din PDF și convertește-le în format Excel (XLSX)."
+  },
+  "pdfToText": {
+    "name": "PDF în text",
+    "subtitle": "Extrage text din fișiere PDF și salvează-l ca text simplu (.txt). Acceptă mai multe fișiere.",
+    "noteLabel": "Notă:",
+    "noteText": "Acest instrument funcționează DOAR cu PDF-uri create digital. Pentru documente scanate sau PDF-uri bazate pe imagini, folosește în schimb instrumentul OCR PDF.",
+    "convertButton": "Extrage textul"
+  },
+  "digitalSignPdf": {
+    "name": "Semnătură digitală PDF",
+    "pageTitle": "Semnătură digitală PDF - Adaugă semnătură criptografică | BentoPDF",
+    "subtitle": "Adaugă o semnătură digitală criptografică în PDF folosind certificate X.509. Acceptă formatele PKCS#12 (.pfx, .p12) și PEM. Cheia ta privată nu îți părăsește niciodată browserul.",
+    "certificateSection": "Certificat",
+    "uploadCert": "Încarcă certificatul (.pfx, .p12, .pem)",
+    "certPassword": "Parola certificatului",
+    "privateKeyPassword": "Parola cheii private",
+    "certPasswordPlaceholder": "Introdu parola certificatului",
+    "certInfo": "Informații despre certificat",
+    "certSubject": "Subiect",
+    "certIssuer": "Emitent",
+    "certValidity": "Valabil",
+    "signatureDetails": "Detaliile semnăturii (opțional)",
+    "reason": "Motiv",
+    "reasonPlaceholder": "ex.: Aprob acest document",
+    "location": "Locație",
+    "locationPlaceholder": "ex.: București, România",
+    "contactInfo": "Informații de contact",
+    "contactPlaceholder": "ex.: email@example.com",
+    "visibleSignature": "Semnătură vizibilă",
+    "visibleSignatureDescription": "Când este activată, o casetă de semnătură vizibilă apare în PDF. Poți încărca o imagine/siglă sau adăuga text. Dacă nu furnizezi niciuna, numele semnatarului din certificat va fi afișat automat.",
+    "signatureImage": "Imagine/siglă pentru semnătură (opțional)",
+    "uploadSignatureImage": "Încarcă imagine (PNG, JPG, WebP)",
+    "signaturePreviewAlt": "Previzualizare semnătură",
+    "remove": "Elimină",
+    "page": "Pagină",
+    "firstPage": "Prima pagină",
+    "lastPage": "Ultima pagină",
+    "allPages": "Toate paginile",
+    "customPage": "Pagină personalizată #",
+    "pageNumber": "Pagina #",
+    "xPosition": "Poziția X (stânga)",
+    "yPosition": "Poziția Y (sus)",
+    "width": "Lățime",
+    "height": "Înălțime",
+    "addTextOverlay": "Adaugă text suprapus",
+    "text": "Text",
+    "textPlaceholder": "ex.: Semnat digital de Ion Popescu",
+    "textColor": "Culoarea textului",
+    "fontSize": "Dimensiune font",
+    "invalidImageTitle": "Imagine invalidă",
+    "invalidImageMessage": "Te rugăm să selectezi o imagine PNG, JPG sau WebP.",
+    "invalidFileTitle": "Fișier invalid",
+    "invalidFileMessage": "Te rugăm să selectezi un fișier PDF.",
+    "invalidCertificateTitle": "Certificat invalid",
+    "invalidCertificateMessage": "Te rugăm să selectezi un fișier de certificat .pfx, .p12 sau .pem.",
+    "certificateLoaded": "Certificat încărcat",
+    "certificateUnlocked": "Certificat deblocat",
+    "failedParsePem": "Analiza fișierului PEM a eșuat",
+    "enterPasswordToUnlock": "Introdu parola pentru deblocare",
+    "invalidPasswordOrCertificate": "Parolă sau certificat invalid",
+    "incorrectPassword": "Parolă incorectă",
+    "failedParseCertificate": "Analiza certificatului a eșuat",
+    "missingDataTitle": "Date lipsă",
+    "missingDataMessage": "Te rugăm să încarci atât un PDF, cât și un certificat valid.",
+    "applyingSignature": "Se aplică semnătura digitală...",
+    "signingFailedTitle": "Semnarea a eșuat",
+    "chainFetchFailed": "Obținerea lanțului de certificate a eșuat. Cauza poate fi o problemă de rețea sau indisponibilitatea proxy-ului de certificate. Verifică conexiunea la internet și încearcă din nou. Dacă problema persistă, contactează asistența.",
+    "failedToSignPdf": "Semnarea PDF-ului a eșuat: {{message}}",
+    "defaultSignatureText": "Semnat digital de {{signer}}\n{{date}}",
+    "pageCount": "{{count}} pagini",
+    "howToStep1Title": "Încarcă PDF-ul",
+    "howToStep1Text": "Selectează documentul PDF pe care vrei să-l semnezi",
+    "howToStep2Title": "Încarcă certificatul",
+    "howToStep2Text": "Furnizează fișierul de certificat .pfx sau .p12 și parola",
+    "howToStep3Title": "Semnează și descarcă",
+    "howToStep3Text": "Aplică semnătura digitală și descarcă PDF-ul semnat",
+    "relatedEncryptDesc": "Protejează PDF-ul cu parolă",
+    "relatedDecryptDesc": "Elimină parola PDF-ului",
+    "relatedFlattenDesc": "Face adnotările permanente",
+    "relatedSanitizeDesc": "Elimină datele ascunse",
+    "relatedPermissionsDesc": "Setează permisiunile PDF",
+    "faqWhatIsQuestion": "Ce este o semnătură digitală?",
+    "faqWhatIsAnswer": "O semnătură digitală este un mecanism criptografic care verifică autenticitatea și integritatea unui document. Spre deosebire de o semnătură desenată, folosește criptografia cu cheie publică (certificate X.509) pentru a dovedi identitatea semnatarului.",
+    "faqFormatsQuestion": "Ce formate de certificat sunt acceptate?",
+    "faqFormatsAnswer": "Acceptăm certificate în format PKCS#12 (.pfx, .p12), care conțin atât certificatul, cât și cheia privată într-un singur fișier criptat. Acestea sunt emise în mod obișnuit de autoritățile de certificare.",
+    "faqPrivateKeyQuestion": "Este cheia mea privată în siguranță?",
+    "faqPrivateKeyAnswer": "Da! Toată procesarea are loc integral în browserul tău. Certificatul, cheia privată și fișierele PDF nu îți părăsesc niciodată dispozitivul și nu sunt încărcate pe niciun server.",
+    "faqValidReadersQuestion": "Va fi semnătura validă în cititoarele PDF?",
+    "faqValidReadersAnswer": "Da, instrumentul creează semnături PKCS#7 detașate standard, recunoscute de toate vizualizatoarele PDF importante. Pentru validare completă, folosește un certificat de la o autoritate de certificare de încredere.",
+    "applySignature": "Aplică semnătura digitală",
+    "successMessage": "PDF-ul a fost semnat cu succes! Semnătura poate fi verificată în orice cititor PDF.",
+    "internetRequiredTitle": "Este necesară conexiunea la internet",
+    "internetRequiredDescription": "Este posibil ca semnarea să necesite obținerea informațiilor despre lanțul de certificate de pe serverul emitentului certificatului tău, pentru a valida semnătura."
+  },
+  "validateSignaturePdf": {
+    "name": "Validare semnătură PDF",
+    "pageTitle": "Validare semnătură PDF - Verifică semnăturile digitale | BentoPDF",
+    "subtitle": "Verifică semnăturile digitale din fișierele PDF. Verifică valabilitatea certificatului, vezi detaliile semnatarului și confirmă integritatea documentului. Toată procesarea are loc în browserul tău."
+  },
+  "timestampPdf": {
+    "name": "Marcare temporală PDF",
+    "pageTitle": "Marcare temporală PDF online gratuit - Marcă temporală RFC 3161 | BentoPDF",
+    "subtitle": "Adaugă o marcă temporală RFC 3161 în PDF folosind un server de încredere Time Stamp Authority (TSA). Dovedește că documentul tău exista la un anumit moment în timp. Nu este necesar niciun certificat.",
+    "tsaSectionTitle": "Server de marcă temporală (TSA)",
+    "selectTsa": "Selectează un server TSA",
+    "applyTimestamp": "Aplică marca temporală",
+    "successMessage": "PDF-ul a primit marca temporală cu succes! Marca temporală poate fi verificată în orice cititor PDF."
+  },
+  "emailToPdf": {
+    "name": "E-mail în PDF",
+    "subtitle": "Convertește fișiere de e-mail (EML, MSG) în format PDF. Acceptă exporturi Outlook și formate standard de e-mail.",
+    "acceptedFormats": "Fișiere EML, MSG",
+    "convertButton": "Convertește în PDF"
+  },
+  "fontToOutline": {
+    "name": "Fonturi în contururi",
+    "subtitle": "Convertește toate fonturile în contururi vectoriale pentru o randare consecventă pe toate dispozitivele."
+  },
+  "deskewPdf": {
+    "name": "Îndreptare PDF",
+    "subtitle": "Îndreaptă automat paginile scanate înclinate folosind OpenCV."
+  },
+  "pdfToWord": {
+    "name": "PDF în Word",
+    "subtitle": "Convertește fișiere PDF în documente Word editabile."
+  },
+  "extractImages": {
+    "name": "Extragere imagini",
+    "subtitle": "Extrage toate imaginile încorporate din fișierele PDF."
+  },
+  "pdfToMarkdown": {
+    "name": "PDF în Markdown",
+    "subtitle": "Convertește textul și tabelele PDF în format Markdown."
+  },
+  "preparePdfForAi": {
+    "name": "Pregătire PDF pentru AI",
+    "subtitle": "Extrage conținutul PDF ca JSON LlamaIndex pentru fluxuri RAG/LLM."
+  },
+  "pdfOcg": {
+    "name": "PDF OCG",
+    "subtitle": "Vizualizează, comută, adaugă și șterge straturi OCG în PDF."
+  },
+  "pdfToPdfa": {
+    "name": "PDF în PDF/A",
+    "subtitle": "Convertește PDF în PDF/A pentru arhivare pe termen lung."
+  },
+  "rasterizePdf": {
+    "name": "Rasterizare PDF",
+    "subtitle": "Convertește PDF-ul într-un PDF bazat pe imagini. Aplatizează straturile și elimină textul selectabil."
+  },
+  "pdfWorkflow": {
+    "name": "Constructor de fluxuri PDF",
+    "subtitle": "Construiește fluxuri personalizate de procesare PDF cu un editor vizual de noduri.",
+    "nodes": "Noduri",
+    "searchNodes": "Caută noduri...",
+    "run": "Rulează",
+    "clear": "Golește",
+    "save": "Salvează",
+    "load": "Încarcă",
+    "export": "Exportă",
+    "import": "Importă",
+    "ready": "Gata",
+    "settings": "Setări",
+    "processing": "Se procesează...",
+    "saveTemplate": "Salvează șablonul",
+    "templateName": "Numele șablonului",
+    "templatePlaceholder": "ex.: Flux pentru facturi",
+    "cancel": "Anulează",
+    "loadTemplate": "Încarcă șablon",
+    "noTemplates": "Nu există încă șabloane salvate.",
+    "ok": "OK",
+    "workflowCompleted": "Flux finalizat",
+    "errorDuringExecution": "Eroare în timpul execuției",
+    "addNodeError": "Adaugă cel puțin un nod pentru a rula fluxul.",
+    "needInputOutput": "Fluxul tău are nevoie de cel puțin un nod de intrare și un nod de ieșire pentru a rula.",
+    "enterName": "Te rugăm să introduci un nume.",
+    "templateExists": "Există deja un șablon cu acest nume.",
+    "templateSaved": "Șablonul „{{name}}” a fost salvat.",
+    "templateLoaded": "Șablonul „{{name}}” a fost încărcat.",
+    "failedLoadTemplate": "Încărcarea șablonului a eșuat.",
+    "noSettings": "Nu există setări configurabile pentru acest nod.",
+    "advancedSettings": "Setări avansate",
+    "specialNodes": {
+      "pdfInput": {
+        "name": "Intrare PDF",
+        "description": "Încarcă unul sau mai multe fișiere PDF"
+      },
+      "download": {
+        "name": "Descărcare",
+        "description": "Descarcă automat ca PDF sau ZIP"
+      }
+    },
+    "errors": {
+      "noPdfsConnected": "Niciun PDF conectat la nodul {{node}}",
+      "noPdfInputs": "Niciun PDF la intrare",
+      "expectedPdfInput": "Se aștepta o intrare PDF",
+      "failedToRenderPage": "Randarea paginii {{page}} a eșuat",
+      "failedToGetCanvasContext": "Obținerea contextului canvas pentru pagina {{page}} a eșuat",
+      "failedToRenderPageToImage": "Randarea paginii {{page}} ca imagine a eșuat",
+      "noPagesProcessed": "Nu a fost procesată nicio pagină",
+      "cpdfNotConfigured": "CoherentPDF nu este configurat. Te rugăm să-l configurezi în Setări avansate.",
+      "workerError": "Eroare în procesul de lucru: {{message}}",
+      "alternateMergeWorkerError": "Eroare în procesul de lucru pentru îmbinare alternată: {{message}}",
+      "noPdfFilesUploaded": "Nu au fost încărcate fișiere PDF în nodul Intrare PDF",
+      "failedToLoadFile": "Încărcarea fișierului „{{file}}” a eșuat - fișierul poate fi corupt",
+      "noImagesUploaded": "Nu au fost încărcate imagini în nodul Intrare imagine",
+      "noWordDocsUploaded": "Nu au fost încărcate documente în nodul Intrare Word",
+      "noExcelUploaded": "Nu au fost încărcate foi de calcul în nodul Intrare Excel",
+      "noPowerPointUploaded": "Nu au fost încărcate prezentări în nodul Intrare PowerPoint",
+      "noCbzUploaded": "Nu au fost încărcate arhive de benzi desenate în nodul Intrare CBZ",
+      "noEmailUploaded": "Nu au fost încărcate fișiere de e-mail în nodul Intrare e-mail",
+      "noEpubUploaded": "Nu au fost încărcate fișiere EPUB în nodul Intrare EPUB",
+      "noFb2Uploaded": "Nu au fost încărcate fișiere FB2 în nodul Intrare FB2",
+      "noJsonUploaded": "Nu au fost încărcate fișiere JSON în nodul Intrare JSON",
+      "noMarkdownUploaded": "Nu au fost încărcate fișiere Markdown în nodul Intrare Markdown",
+      "noMobiUploaded": "Nu au fost încărcate fișiere MOBI în nodul Intrare MOBI",
+      "noOdgUploaded": "Nu au fost încărcate fișiere ODG în nodul Intrare ODG",
+      "noPagesUploaded": "Nu au fost încărcate fișiere Pages în nodul Intrare Pages",
+      "noPubUploaded": "Nu au fost încărcate fișiere PUB în nodul Intrare PUB",
+      "noSvgUploaded": "Nu au fost încărcate fișiere SVG în nodul Intrare SVG",
+      "noTextUploaded": "Nu au fost încărcate fișiere text în nodul Intrare text",
+      "noVsdUploaded": "Nu au fost încărcate fișiere Visio în nodul Intrare VSD",
+      "noWpdUploaded": "Nu au fost încărcate fișiere WPD în nodul Intrare WPD",
+      "noWpsUploaded": "Nu au fost încărcate fișiere WPS în nodul Intrare WPS",
+      "noXmlUploaded": "Nu au fost încărcate fișiere XML în nodul Intrare XML",
+      "noXpsUploaded": "Nu au fost încărcate fișiere XPS în nodul Intrare XPS",
+      "alternateMergeNeedsTwo": "Îmbinarea alternată necesită cel puțin două PDF-uri conectate la intrare",
+      "cropMarginsExceed": "Marginile de decupare depășesc dimensiunile paginii. Redu valorile de decupare.",
+      "digitalSignNoCertificate": "Niciun certificat încărcat în nodul Semnătură digitală",
+      "encryptUserPasswordRequired": "Parola utilizatorului este necesară pentru criptare",
+      "extractImagesNoneFound": "Nu au fost găsite imagini în niciunul dintre PDF-urile conectate",
+      "invertColorsFailedReadImage": "Citirea datelor imaginii a eșuat",
+      "overlayRequiresPdf": "Nodul Suprapunere necesită un PDF de suprapunere la intrare.",
+      "pdfToCsvNoTables": "Nu au fost găsite tabele în PDF",
+      "pdfToXlsxNoTables": "Nu au fost găsite tabele în {{file}}",
+      "posterizeFailedTileCanvas": "Obținerea contextului canvas pentru dală a eșuat",
+      "redactNoText": "Redactare: Nu a fost specificat text de redactat",
+      "removeBlankPagesAllBlank": "Toate paginile sunt goale",
+      "svgFailedToConvert": "Conversia SVG a eșuat",
+      "svgFailedToLoad": "Încărcarea SVG a eșuat",
+      "timestampFailed": "Aplicarea mărcii temporale folosind TSA {{tsa}} a eșuat: {{message}}",
+      "noOutputNodes": "Nu au fost găsite noduri de ieșire. Adaugă un nod Descărcare pentru a finaliza fluxul.",
+      "circularDependency": "A fost detectată o dependență circulară în flux. Te rugăm să elimini buclele dintre noduri.",
+      "encryptOrdering": "Nodul Criptare alimentează „{{target}}”, care poate eșua pe date criptate. Mută Criptare chiar înaintea nodului de ieșire.",
+      "invalidWorkflowFile": "Fișier de flux invalid: lipsește lista de noduri sau de conexiuni.",
+      "storageQuotaExceeded": "Salvarea fluxului a eșuat: cota de stocare a fost depășită. Încearcă să ștergi șabloanele vechi.",
+      "failedToImport": "Importul fluxului a eșuat: {{message}}"
+    }
+  },
+  "wasmSettings": {
+    "title": "Setări pentru funcții avansate",
+    "description": "Configurează modulele externe de procesare pentru a activa funcții PDF avansate. Aceste module sunt opționale și licențiate separat.",
+    "status": {
+      "testing": "Se testează...",
+      "customOverride": "Suprascriere personalizată",
+      "preConfigured": "Preconfigurat",
+      "notConfigured": "Neconfigurat"
+    },
+    "preconfiguredTitle": "Preconfigurat și gata de utilizare.",
+    "preconfiguredDescription": "Modulele avansate de procesare sunt încărcate automat de pe CDN. Poți suprascrie URL-urile de mai jos dacă ai nevoie de o sursă personalizată (de ex., pentru instalări izolate de internet sau găzduite local).",
+    "usingDefault": "Se folosește valoarea implicită: {{url}}",
+    "pymupdfSubtitle": "Motor de procesare a documentelor",
+    "pymupdfFeatures": "Activează: PDF în text, Markdown, SVG, DOCX, Excel • Extragere imagini/tabele • Conversie de formate",
+    "testButton": "Testează",
+    "recommendedLabel": "Recomandat:",
+    "copyTitle": "Copiază în clipboard",
+    "ghostscriptSubtitle": "Motor de conversie PDF/A",
+    "ghostscriptFeatures": "Activează: conversie PDF/A-1b, PDF/A-2b, PDF/A-3b • Fonturi în contururi",
+    "cpdfSubtitle": "Motor pentru marcaje și metadate",
+    "cpdfFeatures": "Activează: împărțire după marcaje • Editare marcaje • Metadate PDF",
+    "saveConfiguration": "Salvează configurația",
+    "savingConfiguration": "Se salvează configurația...",
+    "savedTitle": "Salvat",
+    "savedMessage": "Configurația a fost salvată cu succes!",
+    "errorTitle": "Eroare",
+    "failedSave": "Salvarea configurației a eșuat: {{message}}",
+    "emptyUrlTitle": "URL gol",
+    "emptyUrlMessage": "Te rugăm să introduci un URL de testat.",
+    "testSuccessTitle": "Succes",
+    "connectionSuccess": "Conexiunea la {{package}} a reușit!",
+    "connectionFailedTitle": "Conexiune eșuată",
+    "connectionFailedMessage": "Nu s-a putut conecta la URL.",
+    "resetDefaults": "Resetează la valorile implicite",
+    "resetTitle": "Resetare",
+    "resetWithDefaults": "Suprascrierile personalizate au fost șterse. Valorile preconfigurate implicite sunt active.",
+    "resetNoDefaults": "Toate configurațiile și modulele din cache au fost șterse.",
+    "licenseTitle": "Notă privind licența:",
+    "licenseDescription": "Modulele externe (PyMuPDF, Ghostscript, CoherentPDF) sunt licențiate sub AGPL-3.0 sau licențe copyleft similare. Prin configurarea și utilizarea acestor module, ești de acord cu termenii licențelor respective. BentoPDF este compatibil cu orice implementare Ghostscript WASM și PyMuPDF WASM care respectă interfața așteptată."
+  },
+  "pdfOverlay": {
+    "name": "Suprapunere PDF",
+    "subtitle": "Suprapune sau plasează sub paginile unui PDF paginile altui PDF.",
+    "basePdfLabel": "PDF de bază",
+    "uploadBasePdf": "Încarcă PDF-ul de bază",
+    "overlayPdfLabel": "PDF de suprapunere / subpunere",
+    "uploadOverlayPdf": "Încarcă PDF-ul de suprapunere/subpunere",
+    "modeLabel": "Mod",
+    "overlayOption": "Suprapunere (deasupra paginilor)",
+    "underlayOption": "Subpunere (în spatele paginilor)",
+    "pageRangeLabel": "Aplică pe paginile (opțional)",
+    "pageRangeHint": "Folosește „z” pentru ultima pagină. Lasă gol pentru a aplica pe toate paginile.",
+    "repeatLabel": "Repetă paginile de suprapunere/subpunere dacă baza este mai lungă",
+    "processButton": "Aplică suprapunerea / subpunerea",
+    "howItWorksUploadTitle": "Încarcă două PDF-uri",
+    "howItWorksUploadDescription": "Încarcă PDF-ul de bază și PDF-ul pe care vrei să-l suprapui sau să-l plasezi dedesubt.",
+    "howItWorksModeTitle": "Alege modul",
+    "howItWorksModeDescription": "Selectează suprapunere (deasupra) sau subpunere (în spate). Opțional, setează un interval de pagini și repetarea.",
+    "howItWorksDownloadTitle": "Descarcă",
+    "howItWorksDownloadDescription": "Descarcă PDF-ul cu suprapunerea sau subpunerea aplicată.",
+    "faqDifferenceQuestion": "Care este diferența dintre suprapunere și subpunere?",
+    "faqDifferenceAnswer": "Suprapunerea plasează paginile deasupra PDF-ului de bază (ca un filigran). Subpunerea plasează paginile în spatele PDF-ului de bază (ca un antet sau un fundal).",
+    "faqSinglePageQuestion": "Pot folosi un PDF cu o singură pagină ca suprapunere pentru toate paginile?",
+    "faqSinglePageAnswer": "Da! Activează opțiunea de repetare, iar paginile PDF-ului de suprapunere se vor repeta peste toate paginile de bază. Un filigran dintr-o singură pagină se va aplica pe fiecare pagină.",
+    "faqPrivacyQuestion": "Sunt fișierele mele private și sigure?",
+    "faqPrivacyAnswer": "Absolut! Toată procesarea are loc în browserul tău. Fișierele tale nu îți părăsesc niciodată dispozitivul, asigurând confidențialitate deplină."
+  },
+  "unlockPdf": {
+    "name": "Deblocare PDF",
+    "subtitle": "Elimină parola dintr-un PDF pentru ca acesta să se deschidă liber. Necesită parola curentă."
+  },
+  "protectPdf": {
+    "name": "Protejare PDF",
+    "subtitle": "Protejează un PDF cu parolă folosind criptare AES puternică."
+  }
+}

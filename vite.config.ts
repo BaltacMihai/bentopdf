@@ -48,6 +48,7 @@ const SUPPORTED_LANGUAGES = [
   'uk',
   'sk',
   'ca',
+  'ro',
   'fa',
 ] as const;
 const LANG_REGEX = new RegExp(

@@ -1,0 +1,395 @@
+{
+  "nav": {
+    "home": "Acasă",
+    "about": "Despre",
+    "contact": "Contact",
+    "licensing": "Licențiere",
+    "allTools": "Toate instrumentele",
+    "docs": "Documentație",
+    "openMainMenu": "Deschide meniul principal",
+    "language": "Limbă",
+    "searchLanguage": "Caută limba…",
+    "noLanguagesFound": "Nu a fost găsită nicio limbă",
+    "breadcrumb": "Navigare"
+  },
+  "donation": {
+    "message": "Îți place BentoPDF? Ajută-ne să-l păstrăm gratuit și open source!",
+    "button": "Donează"
+  },
+  "hero": {
+    "title": "Setul de",
+    "pdfToolkit": "instrumente PDF",
+    "builtForPrivacy": "creat pentru confidențialitate",
+    "noSignups": "Fără înregistrare",
+    "unlimitedUse": "Utilizare nelimitată",
+    "worksOffline": "Funcționează offline",
+    "startUsing": "Începe acum"
+  },
+  "usedBy": {
+    "title": "Folosit de companii și oameni care lucrează la"
+  },
+  "features": {
+    "title": "De ce să alegi",
+    "bentoPdf": "BentoPDF?",
+    "noSignup": {
+      "title": "Fără înregistrare",
+      "description": "Începe imediat, fără conturi sau e-mailuri."
+    },
+    "noUploads": {
+      "title": "Fără încărcări",
+      "description": "100% pe partea clientului, fișierele tale nu îți părăsesc niciodată dispozitivul."
+    },
+    "foreverFree": {
+      "title": "Gratuit pentru totdeauna",
+      "description": "Toate instrumentele, fără perioade de probă, fără plată."
+    },
+    "noLimits": {
+      "title": "Fără limite",
+      "description": "Folosește cât vrei, fără restricții ascunse."
+    },
+    "batchProcessing": {
+      "title": "Procesare în lot",
+      "description": "Procesează un număr nelimitat de PDF-uri deodată."
+    },
+    "lightningFast": {
+      "title": "Rapid ca fulgerul",
+      "description": "Procesează PDF-uri instantaneu, fără așteptare sau întârzieri."
+    }
+  },
+  "tools": {
+    "title": "Începe cu",
+    "toolsLabel": "Instrumente",
+    "subtitle": "Apasă pe un instrument pentru a deschide încărcătorul de fișiere",
+    "searchPlaceholder": "Caută un instrument (ex.: „împarte”, „organizează”...)",
+    "backToTools": "Înapoi la instrumente",
+    "firstLoadNotice": "Prima încărcare durează puțin, deoarece descărcăm motorul de conversie. După aceea, toate încărcările vor fi instantanee."
+  },
+  "upload": {
+    "clickToSelect": "Apasă pentru a selecta un fișier",
+    "orDragAndDrop": "sau trage și plasează",
+    "pdfOrImages": "PDF-uri sau imagini",
+    "filesNeverLeave": "Fișierele tale nu îți părăsesc niciodată dispozitivul.",
+    "addMore": "Adaugă mai multe fișiere",
+    "clearAll": "Șterge tot",
+    "clearFiles": "Șterge fișierele",
+    "hints": {
+      "singlePdf": "Un singur fișier PDF",
+      "pdfFile": "Fișier PDF",
+      "multiplePdfs2": "Mai multe fișiere PDF (cel puțin 2)",
+      "bmpImages": "Imagini BMP",
+      "oneOrMorePdfs": "Unul sau mai multe fișiere PDF",
+      "pdfDocuments": "Documente PDF",
+      "oneOrMoreCsv": "Unul sau mai multe fișiere CSV",
+      "multiplePdfsSupported": "Sunt acceptate mai multe fișiere PDF",
+      "singleOrMultiplePdfs": "Sunt acceptate unul sau mai multe fișiere PDF",
+      "singlePdfFile": "Un singur fișier PDF",
+      "pdfWithForms": "Fișier PDF cu câmpuri de formular",
+      "heicImages": "Imagini HEIC/HEIF",
+      "jpgImages": "Imagini JPG, JPEG, JP2, JPX",
+      "pdfsOrImages": "PDF-uri sau imagini",
+      "oneOrMoreOdt": "Unul sau mai multe fișiere ODT",
+      "singlePdfOnly": "Doar un singur fișier PDF",
+      "pdfFiles": "Fișiere PDF",
+      "multiplePdfs": "Mai multe fișiere PDF",
+      "pngImages": "Imagini PNG",
+      "pdfFilesOneOrMore": "Fișiere PDF (unul sau mai multe)",
+      "oneOrMoreRtf": "Unul sau mai multe fișiere RTF",
+      "svgGraphics": "Grafice SVG",
+      "tiffImages": "Imagini TIFF",
+      "webpImages": "Imagini WebP"
+    }
+  },
+  "howItWorks": {
+    "title": "Cum funcționează",
+    "step1Title": "Încarcă fișierul",
+    "step1": "Apasă sau trage și plasează fișierul pentru a începe",
+    "step2Title": "Procesează",
+    "step2": "Apasă butonul de procesare pentru a începe",
+    "step3Title": "Descarcă",
+    "step3": "Salvează instantaneu fișierul procesat"
+  },
+  "relatedTools": {
+    "title": "Instrumente PDF similare"
+  },
+  "loader": {
+    "processing": "Se procesează..."
+  },
+  "alert": {
+    "title": "Alertă",
+    "ok": "OK"
+  },
+  "preview": {
+    "title": "Previzualizare document",
+    "downloadAsPdf": "Descarcă ca PDF",
+    "close": "Închide"
+  },
+  "settings": {
+    "title": "Setări",
+    "shortcuts": "Comenzi rapide",
+    "preferences": "Preferințe",
+    "displayPreferences": "Preferințe de afișare",
+    "searchShortcuts": "Caută comenzi rapide...",
+    "shortcutsInfo": "Apasă și ține apăsate tastele pentru a seta o comandă rapidă. Modificările se salvează automat.",
+    "shortcutsWarning": "⚠️ Evită comenzile rapide uzuale ale browserului (Cmd/Ctrl+W, Cmd/Ctrl+T, Cmd/Ctrl+N etc.), deoarece este posibil să nu funcționeze corect.",
+    "import": "Importă",
+    "export": "Exportă",
+    "resetToDefaults": "Resetează la valorile implicite",
+    "fullWidthMode": "Mod lățime completă",
+    "fullWidthDescription": "Folosește întreaga lățime a ecranului pentru toate instrumentele, în loc de un container centrat",
+    "compactMode": "Mod compact",
+    "compactModeDescription": "Afișează instrumentele ca listă compactă în loc de carduri",
+    "advancedSettings": "Setări avansate",
+    "advancedSettingsDescription": "Configurează modulele externe de procesare (PyMuPDF, Ghostscript, CoherentPDF)",
+    "settingsAutoSaved": "Setările sunt salvate automat",
+    "clickToSet": "Apasă pentru a seta",
+    "pressKeys": "Apasă tastele...",
+    "warnings": {
+      "alreadyInUse": "Comandă rapidă deja folosită",
+      "assignedTo": "este deja atribuită pentru:",
+      "chooseDifferent": "Te rugăm să alegi altă comandă rapidă.",
+      "reserved": "Avertisment: comandă rapidă rezervată",
+      "commonlyUsed": "este folosită în mod obișnuit pentru:",
+      "unreliable": "Această comandă rapidă poate să nu funcționeze corect sau poate intra în conflict cu comportamentul browserului/sistemului.",
+      "useAnyway": "Vrei să o folosești oricum?",
+      "resetTitle": "Resetează comenzile rapide",
+      "resetMessage": "Sigur vrei să resetezi toate comenzile rapide la valorile implicite?<br><br>Această acțiune nu poate fi anulată.",
+      "importSuccessTitle": "Import reușit",
+      "importSuccessMessage": "Comenzile rapide au fost importate cu succes!",
+      "importFailTitle": "Import eșuat",
+      "importFailMessage": "Importul comenzilor rapide a eșuat. Format de fișier invalid."
+    }
+  },
+  "warning": {
+    "title": "Avertisment",
+    "cancel": "Anulează",
+    "proceed": "Continuă"
+  },
+  "compliance": {
+    "title": "Datele tale nu îți părăsesc niciodată dispozitivul",
+    "weKeep": "Îți păstrăm",
+    "yourInfoSafe": "informațiile în siguranță",
+    "byFollowingStandards": "respectând standardele globale de securitate.",
+    "processingLocal": "Toată procesarea se face local, pe dispozitivul tău.",
+    "gdpr": {
+      "title": "Conformitate GDPR",
+      "description": "Protejează datele personale și confidențialitatea persoanelor din Uniunea Europeană."
+    },
+    "ccpa": {
+      "title": "Conformitate CCPA",
+      "description": "Oferă rezidenților din California drepturi asupra modului în care informațiile lor personale sunt colectate, utilizate și partajate."
+    },
+    "hipaa": {
+      "title": "Conformitate HIPAA",
+      "description": "Stabilește măsuri de protecție pentru gestionarea informațiilor medicale sensibile în sistemul de sănătate din Statele Unite."
+    }
+  },
+  "faq": {
+    "title": "Întrebări",
+    "questions": "frecvente",
+    "sectionTitle": "Întrebări frecvente",
+    "isFree": {
+      "question": "Este BentoPDF cu adevărat gratuit?",
+      "answer": "Da, absolut. Toate instrumentele BentoPDF sunt 100% gratuite, fără limite de fișiere, fără înregistrare și fără filigrane. Credem că oricine merită acces la instrumente PDF simple și puternice, fără plată."
+    },
+    "areFilesSecure": {
+      "question": "Sunt fișierele mele în siguranță? Unde sunt procesate?",
+      "answer": "Fișierele tale sunt cât se poate de sigure, deoarece nu îți părăsesc niciodată calculatorul. Toată procesarea are loc direct în browserul tău (pe partea clientului). Nu încărcăm niciodată fișierele tale pe un server, astfel încât păstrezi confidențialitatea și controlul deplin asupra documentelor tale."
+    },
+    "platforms": {
+      "question": "Funcționează pe Mac, Windows și mobil?",
+      "answer": "Da! Deoarece BentoPDF rulează integral în browser, funcționează pe orice sistem de operare cu un browser web modern, inclusiv Windows, macOS, Linux, iOS și Android."
+    },
+    "gdprCompliant": {
+      "question": "Este BentoPDF conform GDPR?",
+      "answer": "Da. BentoPDF este pe deplin conform GDPR. Deoarece toată procesarea fișierelor se face local, în browserul tău, iar noi nu colectăm și nu transmitem niciodată fișierele tale către vreun server, nu avem acces la datele tale. Astfel, ești mereu în control asupra documentelor tale."
+    },
+    "dataStorage": {
+      "question": "Stocați sau urmăriți vreunul dintre fișierele mele?",
+      "answer": "Nu. Nu stocăm, nu urmărim și nu înregistrăm niciodată fișierele tale. Tot ce faci în BentoPDF se întâmplă în memoria browserului și dispare odată ce închizi pagina. Nu există încărcări, istoric sau servere implicate."
+    },
+    "different": {
+      "question": "Prin ce se deosebește BentoPDF de alte instrumente PDF?",
+      "answer": "Majoritatea instrumentelor PDF îți încarcă fișierele pe un server pentru procesare. BentoPDF nu face asta niciodată. Folosim tehnologii web moderne și sigure pentru a-ți procesa fișierele direct în browser. Asta înseamnă performanță mai bună, confidențialitate mai puternică și liniște deplină."
+    },
+    "browserBased": {
+      "question": "Cum mă protejează procesarea în browser?",
+      "answer": "Rulând integral în browserul tău, BentoPDF se asigură că fișierele tale nu îți părăsesc niciodată dispozitivul. Astfel dispar riscurile de atacuri asupra serverelor, scurgeri de date sau acces neautorizat. Fișierele tale rămân ale tale, întotdeauna."
+    },
+    "analytics": {
+      "question": "Folosiți cookie-uri sau analize pentru a mă urmări?",
+      "answer": "Nu. BentoPDF nu te urmărește deloc. Nu folosim cookie-uri, analize sau scripturi de urmărire, nici măcar pe site-ul live bentopdf.com. Nu știm niciodată cine ești sau ce faci cu instrumentele."
+    }
+  },
+  "testimonials": {
+    "title": "Ce spun",
+    "users": "utilizatorii",
+    "say": "noștri"
+  },
+  "support": {
+    "title": "Îți place munca mea?",
+    "description": "BentoPDF este un proiect făcut din pasiune, creat pentru a oferi tuturor un set de instrumente PDF gratuit, privat și puternic. Dacă îl găsești util, ia în considerare susținerea dezvoltării lui. Fiecare cafea ajută!",
+    "buyMeCoffee": "Cumpără-mi o cafea"
+  },
+  "footer": {
+    "copyright": "© 2026 BentoPDF. Toate drepturile rezervate.",
+    "version": "Versiune",
+    "company": "Companie",
+    "aboutUs": "Despre noi",
+    "faqLink": "Întrebări frecvente",
+    "contactUs": "Contactează-ne",
+    "tools": "Instrumente",
+    "pdfConverter": "Convertor PDF",
+    "pdfSecurity": "Securitate PDF",
+    "mergeSplit": "Îmbină și împarte PDF",
+    "legal": "Informații legale",
+    "termsAndConditions": "Termeni și condiții",
+    "privacyPolicy": "Politica de confidențialitate",
+    "followUs": "Urmărește-ne",
+    "privacyShort": "Confidențialitate",
+    "termsShort": "Termeni"
+  },
+  "merge": {
+    "title": "Îmbină PDF-uri",
+    "description": "Combină fișiere întregi sau selectează pagini specifice pentru a le îmbina într-un document nou.",
+    "fileMode": "Mod fișier",
+    "pageMode": "Mod pagină",
+    "howItWorks": "Cum funcționează:",
+    "fileModeInstructions": [
+      "Apasă și trage pictograma pentru a schimba ordinea fișierelor.",
+      "În caseta „Pagini” a fiecărui fișier poți specifica intervale (ex.: „1-3, 5”) pentru a îmbina doar acele pagini.",
+      "Lasă caseta „Pagini” goală pentru a include toate paginile din acel fișier."
+    ],
+    "pageModeInstructions": [
+      "Mai jos sunt afișate toate paginile din PDF-urile încărcate.",
+      "Trage și plasează pur și simplu miniaturile paginilor pentru a crea ordinea exactă dorită pentru noul fișier."
+    ],
+    "mergePdfs": "Îmbină PDF-uri"
+  },
+  "common": {
+    "page": "Pagină",
+    "pages": "Pagini",
+    "of": "din",
+    "download": "Descarcă",
+    "cancel": "Anulează",
+    "save": "Salvează",
+    "delete": "Șterge",
+    "edit": "Editează",
+    "add": "Adaugă",
+    "remove": "Elimină",
+    "loading": "Se încarcă...",
+    "loadingPageCount": "Se încarcă paginile...",
+    "error": "Eroare",
+    "success": "Succes",
+    "file": "Fișier",
+    "files": "Fișiere",
+    "close": "Închide",
+    "convert": "Convertește",
+    "unknownError": "Eroare necunoscută"
+  },
+  "about": {
+    "hero": {
+      "title": "Instrumentele PDF ar trebui să fie",
+      "subtitle": "rapide, private și gratuite.",
+      "noCompromises": "Fără compromisuri."
+    },
+    "mission": {
+      "title": "Misiunea",
+      "titleDim": "noastră",
+      "description": "Să oferim cea mai completă trusă de instrumente PDF, care îți respectă confidențialitatea și nu cere niciodată plată. Credem că instrumentele esențiale pentru documente trebuie să fie accesibile tuturor, oriunde, fără bariere."
+    },
+    "philosophy": {
+      "label": "Filosofia noastră de bază",
+      "title": "Confidențialitatea mai întâi. Mereu.",
+      "description": "Fiecare instrument BentoPDF rulează local, în browserul tău. Fișierele tale nu sunt încărcate niciodată, nimeni altcineva nu îți vede documentele și nimic nu urmărește ce faci."
+    },
+    "whyBentopdf": {
+      "title": "De ce",
+      "speed": {
+        "title": "Creat pentru viteză",
+        "description": "Nu există pas de încărcare sau descărcare. Fișierele sunt procesate direct în browser folosind WebAssembly, așa că nu aștepți niciodată după un server."
+      },
+      "free": {
+        "title": "Gratuit",
+        "description": "Fiecare instrument este gratuit, fără perioade de probă, abonamente sau filigrane. Dezvoltarea este finanțată prin licențe comerciale."
+      },
+      "noAccount": {
+        "title": "Nu necesită cont",
+        "description": "Deschide orice instrument și începe imediat. Fără e-mail, fără parolă, fără informații personale."
+      },
+      "openSource": {
+        "title": "Open Source",
+        "description": "Codul este public pe GitHub sub licența AGPL-3.0, astfel încât poți verifica exact cum sunt gestionate fișierele tale. Se bazează pe proiecte open source precum PDF.js, pdf-lib, qpdf și LibreOffice."
+      }
+    },
+    "cta": {
+      "title": "Ești gata să începi?",
+      "description": "Alătură-te miilor de utilizatori care se încred în BentoPDF pentru nevoile lor zilnice cu documente. Descoperă diferența pe care o pot face confidențialitatea și performanța.",
+      "button": "Explorează toate instrumentele"
+    }
+  },
+  "contact": {
+    "title": "Ia legătura cu noi",
+    "subtitle": "Ne-ar plăcea să auzim de la tine. Fie că ai o întrebare, o părere sau o solicitare de funcționalitate, nu ezita să ne scrii.",
+    "email": "Ne poți contacta direct prin e-mail la:"
+  },
+  "licensing": {
+    "title": "Licențiere pentru",
+    "subtitle": "Alege licența care se potrivește nevoilor tale."
+  },
+  "multiTool": {
+    "uploadPdfs": "Încarcă PDF-uri",
+    "upload": "Încarcă",
+    "addBlankPage": "Adaugă pagină goală",
+    "edit": "Editare:",
+    "undo": "Anulează",
+    "redo": "Refă",
+    "reset": "Resetează",
+    "selection": "Selecție:",
+    "selectAll": "Selectează tot",
+    "deselectAll": "Deselectează tot",
+    "rotate": "Rotire:",
+    "rotateLeft": "Stânga",
+    "rotateRight": "Dreapta",
+    "transform": "Transformare:",
+    "duplicate": "Duplică",
+    "split": "Împarte",
+    "clear": "Ștergere:",
+    "delete": "Șterge",
+    "download": "Descărcare:",
+    "downloadSelected": "Descarcă selecția",
+    "exportPdf": "Exportă PDF",
+    "uploadPdfFiles": "Selectează fișiere PDF sau imagini",
+    "dragAndDrop": "Trage și plasează aici fișiere PDF sau imagini, sau apasă pentru a selecta",
+    "selectFiles": "Selectează fișiere",
+    "dropToAdd": "Plasează fișiere PDF sau imagini pentru a le adăuga",
+    "convertingImages": "Se convertesc imaginile în PDF...",
+    "failedToConvertImages": "Conversia imaginilor în PDF a eșuat.",
+    "renderingPages": "Se randează paginile...",
+    "actions": {
+      "duplicatePage": "Duplică această pagină",
+      "deletePage": "Șterge această pagină",
+      "insertPdf": "Inserează PDF după această pagină",
+      "toggleSplit": "Comută împărțirea după această pagină"
+    },
+    "pleaseWait": "Te rugăm să aștepți",
+    "pagesRendering": "Paginile sunt încă în curs de randare. Te rugăm să aștepți...",
+    "noPagesSelected": "Nicio pagină selectată",
+    "selectOnePage": "Te rugăm să selectezi cel puțin o pagină pentru descărcare.",
+    "noPages": "Nicio pagină",
+    "noPagesToExport": "Nu există pagini de exportat.",
+    "renderingTitle": "Se randează previzualizările paginilor",
+    "errorRendering": "Randarea miniaturilor paginilor a eșuat",
+    "error": "Eroare",
+    "failedToLoad": "Încărcarea a eșuat"
+  },
+  "simpleMode": {
+    "title": "Instrumente PDF",
+    "subtitle": "Selectează un instrument pentru a începe"
+  },
+  "disabledTool": {
+    "title": "Instrument indisponibil",
+    "heading": "Acest instrument a fost dezactivat",
+    "message": "Acest instrument nu este disponibil în instalarea ta. Contactează administratorul pentru mai multe informații.",
+    "backHome": "Înapoi la pagina principală"
+  }
+}
