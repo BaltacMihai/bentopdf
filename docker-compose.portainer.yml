@@ -8,6 +8,7 @@
 #
 # The first deploy builds the image on the Docker host (takes a few minutes and
 # ~3 GB RAM). The default language is baked in at build time.
+
 services:
   bentopdf:
     build:
@@ -15,13 +16,16 @@ services:
       dockerfile: Dockerfile
       args:
         VITE_DEFAULT_LANGUAGE: ${DEFAULT_LANGUAGE:-ro}
-        SIMPLE_MODE: ${SIMPLE_MODE:-false}
+        SIMPLE_MODE: ${SIMPLE_MODE:-true}
         SITE_URL: ${SITE_URL:-https://www.bentopdf.com}
         ALLOW_INDEXING: ${ALLOW_INDEXING:-false}
+
     image: bentopdf-ro:latest
-    container_name: bentopdf
+    container_name: bentopdf-ro
     restart: unless-stopped
+
     ports:
-      - '${BENTOPDF_PORT:-8080}:8080'
+      - '100.64.96.55:${BENTOPDF_PORT:-8087}:8080'
+
     environment:
       - DISABLE_IPV6=${DISABLE_IPV6:-false}
